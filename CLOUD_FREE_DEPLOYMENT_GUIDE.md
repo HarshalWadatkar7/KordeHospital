@@ -44,7 +44,7 @@ Yeh guide follow karke aap **₹0 (Bilkul Free, Bina Credit Card Ke)** poori web
    - `DB_PASS` = *(Step 1 wala TiDB Password)*
    - `DB_SSL` = `true`
    - `ADMIN_USER` = `admin` *(ya apni marzi ka username)*
-   - `ADMIN_PASS` = `Korde@2026` *(apna strong password rakhein)*
+   - `ADMIN_PASS` = `<apna-strong-password>` *(apna strong password rakhein)*
 5. **"Create Web Service"** par click karein!
    - 3–4 minute me Render `Dockerfile` build karke aapki website live kar dega (jaise: `https://korde-hospital.onrender.com`).
 
