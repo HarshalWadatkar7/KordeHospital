@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: korde-hospital
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: DB_HOST
+        sync: false
+      - key: DB_PORT
+        value: "4000"
+      - key: DB_NAME
+        value: "kordehospital"
+      - key: DB_USER
+        sync: false
+      - key: DB_PASS
+        sync: false
+      - key: DB_SSL
+        value: "true"
+      - key: ADMIN_USER
+        value: "admin"
+      - key: ADMIN_PASS
+        value: "admin123"

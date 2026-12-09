@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health Blog & Gyankosh | KORDE MULTISPECIALITY MOTHER & CHILD CARE UNIT</title>
+    <link rel="stylesheet" href="css/style.css?v=26.0">
+</head>
+<body>
+
+        <!-- TOP HEADER BAR WITH REAL-TIME OPD INDICATOR & SOCIAL LINKS -->
+    <div class="top-header-bar">
+        <div class="top-header-info">
+            <span><i class="fa-solid fa-hospital"></i> Reg No: WMC/NCR-95/2023</span>
+            <span><i class="fa-solid fa-location-dot"></i> Indira Chowk, Warud - 444906</span>
+            <a href="tel:9403106464"><i class="fa-solid fa-phone-volume"></i> OPD Desk: 9403106464</a>
+            <a href="tel:9404064640"><i class="fa-solid fa-user-doctor"></i> Dr. Ankush: 9404064640</a>
+            <a href="tel:9404064640"><i class="fa-solid fa-user-doctor"></i> Dr. Shweta: 9404064640</a>
+        </div>
+        <div class="top-header-right">
+            <div id="google_translate_element"></div>
+            <a href="https://wa.me/919403106464" target="_blank" title="WhatsApp" style="color:#25d366; font-size:16px; margin-right:4px;"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://www.instagram.com" target="_blank" title="Instagram" style="color:#e1306c; font-size:16px; margin-right:4px;"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.facebook.com/share/14ws848YgEJ/" target="_blank" title="Facebook" style="color:#1877f2; font-size:16px; margin-right:8px;"><i class="fa-brands fa-facebook"></i></a>
+            <span id="liveOpdStatus" class="live-opd-badge">
+                <span class="live-dot"></span> Checking Live OPD Hours...
+            </span>
+        </div>
+    </div>
+
+        <!-- MAIN HEADER -->
+    <header>
+        <a href="index.html" class="logo" style="display:flex; align-items:center; gap:12px; text-decoration:none; flex-shrink:0;">
+            <div class="logo-icon" style="width:46px; height:46px; min-width:46px; max-width:46px; min-height:46px; max-height:46px; background:#ffffff; border-radius:10px; display:flex; align-items:center; justify-content:center; padding:3px; box-shadow:0 3px 10px rgba(0,0,0,0.18); overflow:hidden; box-sizing:border-box; flex-shrink:0;">
+                <img src="images/korde-logo.png" alt="Korde Multispeciality Hospital Logo" style="width:40px; height:40px; max-width:40px; max-height:40px; object-fit:contain; display:block;">
+            </div>
+            <div class="logo-text">
+                <h1 style="font-size:18px; font-weight:800; color:#ffffff; margin:0; line-height:1.15; text-transform:uppercase; letter-spacing:-0.2px;">KORDE MULTISPECIALITY</h1>
+                <p style="font-size:11px; color:#bfeaf4; margin:2px 0 0; font-weight:700; text-transform:uppercase; letter-spacing:0.4px;">MOTHER &amp; CHILD CARE UNIT</p>
+                <span style="font-size:9.5px; color:#a5f3fc; opacity:0.9; letter-spacing:0.3px; display:block; line-height:1.2;">Warud, Dist. Amravati</span>
+            </div>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" onclick="toggleMobileMenu(event)" aria-label="Toggle Navigation">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <nav id="mainNav">
+            <a href="index.html" ><i class="fa-solid fa-house"></i> Home</a>
+            <a href="about.html" ><i class="fa-solid fa-hospital-user"></i> About</a>
+            <a href="doctors.html" ><i class="fa-solid fa-user-doctor"></i> Doctors</a>
+            <a href="services.html" ><i class="fa-solid fa-stethoscope"></i> Services</a>
+            <a href="blog.html" class="active"><i class="fa-solid fa-newspaper"></i> Health Blog</a>
+            <a href="appointment.html" ><i class="fa-solid fa-calendar-check"></i> Book OPD</a>
+            <a href="contact.html" ><i class="fa-solid fa-envelope"></i> Contact Us</a>
+        </nav>
+    </header>
+
+    
+
+
+    <!-- PAGE HEADER BANNER -->
+    <div class="page-header-banner">
+        <h1>Health Blog & Gyankosh</h1>
+        <p>Medical knowledge, pediatric guidance, maternity advice, and wellness insights from our specialist doctors.</p>
+    </div>
+
+    <!-- MAIN BLOG SECTION -->
+    <section class="section" style="padding-top: 40px; background:var(--bg-main);">
+        <div class="blog-grid">
+
+            <!-- FEATURED MASTER ARTICLE: SUVARNAPRASHAN -->
+            <div class="blog-card" style="grid-column: span 12; max-width: 900px; margin: 0 auto 30px auto;">
+                <div class="blog-header-banner" style="background:linear-gradient(135deg, #075b75 0%, #0d9488 100%); padding: 25px 30px;">
+                    <span class="blog-badge" style="background:rgba(255,255,255,0.22); color:#ffffff;"><i class="fa-solid fa-sun"></i> AYURVEDA & PEDIATRIC IMMUNITY</span>
+                    <h2 style="font-size:24px; font-weight:800; color:#ffffff; margin:12px 0 6px;">Benefits of Suvarnaprashan (Swarnaprashana): Origins, Core Ingredients & Modern Insights</h2>
+                    <h4 style="font-size:13px; opacity:0.9; margin:0; color:#ccfbf1;"><i class="fa-solid fa-calendar-check"></i> Classical Ayurvedic Pediatrics & Wellness Guide | Monthly Pushya Nakshatra</h4>
+                </div>
+                <div class="blog-card-content" style="padding: 30px;">
+                    <div class="blog-author" style="margin-bottom:20px; font-size:15px; color:#075b75; font-weight:700;">
+                        <i class="fa-solid fa-user-doctor"></i> Dr. Ankush Ashokrao Korde | Consulting Physician & Child Healthcare Specialist
+                    </div>
+                    
+                    <p class="blog-excerpt" style="font-size:15px; line-height:1.8; color:#334155; margin-bottom:25px;">
+                        <strong>Suvarnaprashan</strong> (also known as <em>Swarnaprashana</em> or <em>Suvarna Prashana</em>) is an ancient Ayurvedic immunization and rejuvenation ritual for children. The term translates literally to "gold consumption" (<em>Suvarna</em> meaning gold and <em>Prashana</em> meaning to eat or lick). It is classified as one of the 16 <em>Samskaras</em> (sacred life-stage rituals) in classical Indian texts.
+                    </p>
+
+                    <div style="background:#f8fafc; border-left:4px solid #075b75; padding:18px 20px; border-radius:10px; margin-bottom:24px;">
+                        <h3 style="color:#075b75; margin:0 0 10px; font-size:17px; font-weight:700;"><i class="fa-solid fa-scroll"></i> 1. Historical and Canonical Origins</h3>
+                        <ul style="color:#334155; line-height:1.7; font-size:14px; margin:0; padding-left:20px;">
+                            <li><strong>Primary Source Text:</strong> The foundational description of Suvarnaprashan comes from the <em>Kashyapa Samhita</em>, an ancient Ayurvedic treatise dedicated primarily to pediatrics (<em>Kaumarbhritya</em>).</li>
+                            <li><strong>The Ritual Practice:</strong> Historically, it is rooted in <em>Jatakarma Samskara</em>—a newborn care ritual performed immediately after birth. Classical literature like the <em>Manusmriti</em> and texts by ancient sages like Acharya Vagbhatta and Acharya Sushrut dictate making the infant lick a mixture of pure gold, honey, ghee, and specific herbs while chanting protective hymns to purify and strengthen the baby.</li>
+                        </ul>
+                    </div>
+
+                    <div style="background:#f8fafc; border-left:4px solid #0d9488; padding:18px 20px; border-radius:10px; margin-bottom:24px;">
+                        <h3 style="color:#0d9488; margin:0 0 10px; font-size:17px; font-weight:700;"><i class="fa-solid fa-mortar-pestle"></i> 2. Core Ingredients of the Formulation</h3>
+                        <p style="color:#475569; font-size:14px; margin-bottom:12px;">The electuary is prepared by blending four primary classical components:</p>
+                        <ul style="color:#334155; line-height:1.7; font-size:14px; margin:0; padding-left:20px;">
+                            <li><strong>Swarna Bhasma (Purified Gold Ash):</strong> Gold is processed through rigorous, classical Ayurvedic purification methods to convert it into nano-sized ash particle forms, making it bioavailable and safe for consumption.</li>
+                            <li><strong>Cow Ghrita (Pure Ghee):</strong> Acting as a lipid carrier, pure cow ghee easily crosses the blood-brain barrier to nourish the nervous system.</li>
+                            <li><strong>Madhu (Raw Honey):</strong> Serves as a natural catalyst (<em>Anupana</em>) to improve taste and cellular absorption while providing inherent antimicrobial properties.</li>
+                            <li><strong>Medhya Herbs (Nootropic Herbs):</strong> Depending on specific scriptural formulations (such as those by Acharya Sushrut), the blend includes powerful brain-tonics like <em>Brahmi, Vacha, Shankhapushpi, Kustha,</em> and <em>Durva</em> to enhance cognitive development.</li>
+                        </ul>
+                    </div>
+
+                    <div style="background:#f8fafc; border-left:4px solid #d97706; padding:18px 20px; border-radius:10px; margin-bottom:24px;">
+                        <h3 style="color:#b45309; margin:0 0 10px; font-size:17px; font-weight:700;"><i class="fa-solid fa-star"></i> 3. Key Benefits Listed in Classical Texts</h3>
+                        <p style="color:#475569; font-size:14px; margin-bottom:12px;">According to classical Ayurvedic claims and modern clinical reviews, Suvarnaprashan acts as a <em>Rasayana</em> (rejuvenative agent) offering several holistic health benefits:</p>
+                        <ul style="color:#334155; line-height:1.7; font-size:14px; margin:0; padding-left:20px;">
+                            <li><strong>Immune Modulation:</strong> Acts as a non-specific immune booster, increasing a child's natural resistance against recurrent seasonal infections, coughs, and colds.</li>
+                            <li><strong>Cognitive Enhancement:</strong> Improves memory capacity (<em>Medha</em>), intellect, concentration, and overall grasp of speech and language.</li>
+                            <li><strong>Physical Development:</strong> Supports metabolic function, enhances physical strength, and improves skin complexion.</li>
+                        </ul>
+                    </div>
+
+                    <div style="background:#f8fafc; border-left:4px solid #805ad5; padding:18px 20px; border-radius:10px; margin-bottom:24px;">
+                        <h3 style="color:#6b46c1; margin:0 0 10px; font-size:17px; font-weight:700;"><i class="fa-solid fa-calendar-check"></i> 4. Administration, Dosage, and Timing</h3>
+                        <ul style="color:#334155; line-height:1.7; font-size:14px; margin:0; padding-left:20px;">
+                            <li><strong>Age Group:</strong> Classically indicated for children from the time of birth up to 16 years of age.</li>
+                            <li><strong>The Significance of Pushya Nakshatra:</strong> While it can be given daily for specific therapeutic goals, it is traditionally administered once a month on the day of <strong>Pushya Nakshatra</strong>. According to Hindu astrology and Ayurveda, this lunar mansion is considered highly auspicious, and medicines given on this day yield the highest efficacy and potency.</li>
+                            <li><strong>Dosage:</strong> The dosage varies by age and the concentration of the Swarna Bhasma used, typically calculated by an Ayurvedic physician.</li>
+                        </ul>
+                    </div>
+
+                    <div style="background:#eff6ff; border-left:4px solid #2563eb; padding:18px 20px; border-radius:10px; margin-bottom:24px;">
+                        <h3 style="color:#1d4ed8; margin:0 0 10px; font-size:17px; font-weight:700;"><i class="fa-solid fa-user-doctor"></i> 5. The Modern Medical Perspective</h3>
+                        <p style="color:#1e3a8a; line-height:1.7; font-size:14px; margin:0;">
+                            <strong>Adjuvant, Not a Replacement:</strong> Leading practitioners emphasize that Suvarnaprashan is a traditional wellness protocol meant to complement—not replace—routine modern pediatric healthcare, standard clinical care, and compulsory childhood vaccination schedules.
+                        </p>
+                    </div>
+
+                    <div class="blog-footer" style="margin-top:30px; border-top:1px solid #e2e8f0; padding-top:20px;">
+                        <span style="font-size:13.5px; color:var(--text-secondary); font-weight:600;"><i class="fa-solid fa-clock"></i> 6 Min Read</span>
+                        <a href="appointment.html" class="btn" style="background:#075b75; color:#ffffff;">
+                            <i class="fa-solid fa-calendar-plus"></i> Book Suvarnaprashan Drops
+                        </a>
+                    </div>
+
+                    <!-- SOCIAL SHARE SECTION -->
+                    <div class="blog-share-section" style="margin-top:24px; padding:18px 22px; background:#f8fafc; border-radius:14px; border:1px solid #e2e8f0; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px;">
+                        <div style="display:flex; align-items:center; gap:10px;">
+                            <div style="width:36px; height:36px; border-radius:50%; background:#e0f2fe; color:#0369a1; display:flex; align-items:center; justify-content:center; font-size:16px;">
+                                <i class="fa-solid fa-share-nodes"></i>
+                            </div>
+                            <div>
+                                <strong style="color:#0f172a; font-size:14px; display:block;">Share This Health Guide</strong>
+                                <span style="color:#64748b; font-size:12px;">Help your friends &amp; family stay healthy</span>
+                            </div>
+                        </div>
+                        <div class="share-buttons" style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+                            <a href="https://api.whatsapp.com/send?text=Read%20this%20informative%20guide%20on%20Suvarnaprashan%20from%20KORDE%20MULTISPECIALITY%20HOSPITAL%20Warud%3A%20https%3A%2F%2Fkordehospital.com%2Fblog.html" target="_blank" class="share-btn share-whatsapp" style="background:#25d366; color:#ffffff; padding:8px 15px; border-radius:8px; font-size:13px; font-weight:700; text-decoration:none; display:inline-flex; align-items:center; gap:6px; box-shadow:0 3px 10px rgba(37,211,102,0.3); transition:transform 0.2s;">
+                                <i class="fa-brands fa-whatsapp" style="font-size:16px;"></i> WhatsApp
+                            </a>
+                            <button type="button" onclick="shareNative('Benefits of Suvarnaprashan - Korde Hospital', 'Classical Ayurvedic Pediatrics & Wellness Guide by Dr. Ankush Korde', window.location.href)" class="share-btn share-native" style="background:linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); color:#ffffff; padding:8px 15px; border-radius:8px; font-size:13px; font-weight:700; border:none; cursor:pointer; display:inline-flex; align-items:center; gap:6px; box-shadow:0 3px 10px rgba(220,39,67,0.35);">
+                                <i class="fa-brands fa-instagram" style="font-size:16px;"></i> Share / Insta
+                            </button>
+                            <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fkordehospital.com%2Fblog.html" target="_blank" class="share-btn share-fb" style="background:#1877f2; color:#ffffff; padding:8px 15px; border-radius:8px; font-size:13px; font-weight:700; text-decoration:none; display:inline-flex; align-items:center; gap:6px; box-shadow:0 3px 10px rgba(24,119,242,0.3);">
+                                <i class="fa-brands fa-facebook" style="font-size:16px;"></i> Facebook
+                            </a>
+                            <button type="button" onclick="copyBlogLink(this)" class="share-btn share-copy" style="background:#075b75; color:#ffffff; padding:8px 15px; border-radius:8px; font-size:13px; font-weight:700; border:none; cursor:pointer; display:inline-flex; align-items:center; gap:6px; box-shadow:0 3px 10px rgba(7,91,117,0.3);">
+                                <i class="fa-solid fa-link" style="font-size:14px;"></i> Copy Link
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+</div>
+        <!-- DYNAMICALLY ADDED HEALTH BLOGS FROM ADMIN PORTAL -->
+        <div id='dynamicBlogsContainer' class='blog-grid' style='max-width:1200px; margin:30px auto 0 auto; display:grid; grid-template-columns:repeat(auto-fit, minmax(320px, 1fr)); gap:24px;'></div>
+    </section>
+
+    <!-- ARTICLE POPUP MODAL -->
+    <div id="blogArticleModal" class="blog-modal">
+        <div class="blog-modal-box">
+            <button onclick="closeBlogModal()" style="position:absolute; top:20px; right:20px; background:none; border:none; font-size:24px; color:var(--primary); cursor:pointer;"><i class="fa-solid fa-xmark"></i></button>
+            <div id="blogArticleContent"></div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-column">
+                <h3><i class="fa-solid fa-hospital-user"></i> KORDE MULTISPECIALITY</h3>
+                <p>MOTHER &amp; CHILD CARE UNIT</p>
+                <p>Indira Chowk, Ring Road, Warud, Maharashtra</p>
+                <p><strong style="color:white;">Reg No:</strong> WMC/NCR-95/2023</p>
+                <div style="border-radius:10px; overflow:hidden; border:2px solid rgba(255,255,255,0.25); margin-top:12px; box-shadow:0 6px 18px rgba(0,0,0,0.35); width:100%; height:135px; max-width:280px; background:#e5e7eb;">
+                    <iframe src="https://maps.google.com/maps?q=KORDE+MULTISPECIALITY+HOSPITAL+Warud+Amravati+Maharashtra&t=&z=15&ie=UTF8&iwloc=&output=embed" width="100%" height="135" style="border:0; display:block;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+                <a href="https://www.google.com/maps/search/?api=1&query=KORDE+MULTISPECIALITY+HOSPITAL+Warud+Amravati+Maharashtra" target="_blank" style="color:#2dd4bf; font-weight:700; font-size:12px; display:inline-flex; align-items:center; gap:6px; margin-top:8px; text-decoration:none;">
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Open in Google Maps
+                </a>
+            </div>
+
+            <div class="footer-column">
+                <h3><i class="fa-solid fa-link"></i> Quick Navigation</h3>
+                <a href="index.html"><i class="fa-solid fa-angle-right"></i> Home</a>
+                <a href="about.html"><i class="fa-solid fa-angle-right"></i> About Us</a>
+                <a href="doctors.html"><i class="fa-solid fa-angle-right"></i> Our Doctors</a>
+                <a href="services.html"><i class="fa-solid fa-angle-right"></i> Services &amp; OPD</a>
+                <a href="blog.html"><i class="fa-solid fa-angle-right"></i> Health Blog</a>
+                <a href="appointment.html"><i class="fa-solid fa-angle-right"></i> Book Appointment</a>
+                <a href="contact.html"><i class="fa-solid fa-angle-right"></i> Contact Us</a>
+            </div>
+
+            <div class="footer-column">
+                <h3><i class="fa-solid fa-phone"></i> Direct Contacts</h3>
+                <a href="tel:9403106464"><i class="fa-solid fa-phone-volume"></i> OPD Desk: 9403106464</a>
+                <a href="tel:9404064640"><i class="fa-solid fa-phone"></i> Dr. Ankush Korde: 9404064640</a>
+                <a href="tel:9404064640"><i class="fa-solid fa-phone"></i> Dr. Shweta Korde: 9404064640</a>
+                <a href="tel:9404064640"><i class="fa-solid fa-hospital"></i> Hospital: 9404064640</a>
+                <a href="contact.html"><i class="fa-solid fa-clock"></i> View OPD Hours</a>
+            </div>
+
+            <div class="footer-column">
+                <h3><i class="fa-solid fa-share-nodes"></i> Official Channels</h3>
+                <p>Connect with us on official channels:</p>
+                <div style="display:flex; gap:8px; margin:10px 0 16px; flex-wrap:wrap;">
+                    <a href="https://wa.me/919403106464" target="_blank" class="btn btn-whatsapp" style="padding:6px 12px; font-size:13px;"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+                    <a href="https://www.instagram.com" target="_blank" class="btn btn-instagram" style="padding:6px 12px; font-size:13px;"><i class="fa-brands fa-instagram"></i> Instagram</a>
+                    <a href="https://www.facebook.com/share/14ws848YgEJ/" target="_blank" class="btn btn-facebook" style="padding:6px 12px; font-size:13px;"><i class="fa-brands fa-facebook"></i> Facebook</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; KORDE MULTISPECIALITY MOTHER & CHILD CARE UNIT | All Rights Reserved.</p>
+            <p>Mother & Child Unit | Warud, District Amravati, Maharashtra</p>
+        </div>
+    </footer>
+
+    <!-- FLOATING ACTION BUTTON (EMERGENCY HOTLINE ONLY) -->
+    <div class="floating-widget-container" style="position:fixed; bottom:25px; right:25px; z-index:99999; display:flex; flex-direction:column; gap:12px; align-items:flex-end;">
+        <button class="floating-emergency" onclick="openEmergency()" aria-label="Emergency Hotline" style="display:inline-flex; align-items:center; justify-content:center; gap:10px; background:#dc2626; color:#ffffff !important; padding:14px 22px; border-radius:9999px; border:none; outline:none; font-weight:700; font-size:15px; box-shadow:0 8px 24px rgba(220,38,38,0.5); cursor:pointer;">
+            <i class="fa-solid fa-phone-volume" style="font-size:20px; color:#ffffff;"></i> Emergency
+        </button>
+    </div>
+
+    <!-- EMERGENCY POPUP MODAL -->
+    <div id="emergencyPopup" class="emergency-popup">
+        <div class="emergency-box">
+            <h2><i class="fa-solid fa-triangle-exclamation"></i> Emergency Hotlines</h2>
+            <div class="emergency-contact">
+                <div>
+                    <h3>Dr. Ankush Ashokrao Korde</h3>
+                    <p>General Physician | 9404064640</p>
+                </div>
+                <a href="tel:9404064640" class="call-btn"><i class="fa-solid fa-phone"></i> Call</a>
+            </div>
+            <div class="emergency-contact">
+                <div>
+                    <h3>Dr. Shweta Ankush Korde</h3>
+                    <p>Gynaecologist & Physician | 9404064640</p>
+                </div>
+                <a href="tel:9404064640" class="call-btn"><i class="fa-solid fa-phone"></i> Call</a>
+            </div>
+            <div class="emergency-contact">
+                <div>
+                    <h3>Hospital Main Reception</h3>
+                    <p>Warud Center | 9404064640</p>
+                </div>
+                <a href="tel:9404064640" class="call-btn"><i class="fa-solid fa-phone"></i> Call</a>
+            </div>
+            <button class="close-btn" onclick="closeEmergency()"><i class="fa-solid fa-xmark"></i> Close Emergency Modal</button>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script>
+        const articles = {
+            blog1: {
+                title: "Essential Newborn Care & Vaccination Schedule Guide for Parents",
+                author: "Dr. Ankush Ashokrao Korde",
+                content: `
+                    <h3 style="color:var(--primary); margin-bottom:12px;">Navigating the First Months of Infant Care</h3>
+                    <p style="color:var(--text-secondary); line-height:1.7;">Welcoming a newborn is a blissful experience, but it comes with critical medical responsibilities. During the first few weeks, a baby's immune system is still developing, making hygiene and preventive care vital.</p>
+                    <h4 style="color:var(--primary-dark); margin:18px 0 8px;"><i class="fa-solid fa-check"></i> Key Care Guidelines:</h4>
+                    <ul style="color:var(--text-secondary); line-height:1.7; padding-left:20px;">
+                        <li><strong>Breastfeeding:</strong> Exclusive breastfeeding is recommended for the first 6 months. Breast milk provides essential antibodies.</li>
+                        <li><strong>Temperature Regulation:</strong> Keep newborns warm, avoiding direct cold drafts or excessive bundling.</li>
+                        <li><strong>Jaundice Vigilance:</strong> Yellowing of skin or eyes during the first week requires immediate pediatric evaluation.</li>
+                        <li><strong>Timely Immunization:</strong> Birth doses of BCG, OPV, and Hepatitis B must be followed by scheduled 6, 10, and 14-week vaccines.</li>
+                    </ul>
+                `
+            },
+            blog2: {
+                title: "Comprehensive Antenatal Care (ANC) & Nutrition Tips for Expectant Mothers",
+                author: "Dr. Shweta Ankush Korde (Gynaecologist)",
+                content: `
+                    <h3 style="color:var(--primary); margin-bottom:12px;">Ensuring a Healthy Pregnancy & Safe Delivery</h3>
+                    <p style="color:var(--text-secondary); line-height:1.7;">Regular antenatal check-ups ensure that both mother and growing baby remain healthy throughout the pregnancy journey.</p>
+                    <h4 style="color:var(--primary-dark); margin:18px 0 8px;"><i class="fa-solid fa-check"></i> Vital ANC Advice:</h4>
+                    <ul style="color:var(--text-secondary); line-height:1.7; padding-left:20px;">
+                        <li><strong>Balanced Diet:</strong> Incorporate green leafy vegetables, proteins, dairy, and iron-rich foods into your daily meals.</li>
+                        <li><strong>Routine Blood & Ultrasound Exams:</strong> Monitor hemoglobin, blood sugar, blood pressure, and fetal growth milestones.</li>
+                        <li><strong>Warning Signs:</strong> Seek immediate medical attention in case of severe headache, abdominal pain, bleeding, or reduced fetal movements.</li>
+                    </ul>
+                `
+            },
+            blog3: {
+                title: "Recognizing Early Warning Signs of Brain, Spine & Neurological Disorders",
+                author: "Dr. Paresh A. Korde (Neurosurgeon)",
+                content: `
+                    <h3 style="color:var(--primary); margin-bottom:12px;">Neurosurgical Insights on Brain & Spine Health</h3>
+                    <p style="color:var(--text-secondary); line-height:1.7;">Early detection of neurological symptoms significantly improves treatment outcomes in brain and spinal conditions.</p>
+                    <h4 style="color:var(--primary-dark); margin:18px 0 8px;"><i class="fa-solid fa-triangle-exclamation"></i> When to See a Neurosurgeon:</h4>
+                    <ul style="color:var(--text-secondary); line-height:1.7; padding-left:20px;">
+                        <li><strong>Chronic or Sudden Severe Headaches:</strong> Accompanied by vomiting or vision changes.</li>
+                        <li><strong>Spine & Sciatica Pain:</strong> Severe lower back or neck pain radiating down the arms or legs with numbness.</li>
+                        <li><strong>Stroke Signals:</strong> Facial weakness, arm weakness, or slurred speech require emergency neuro-evaluation.</li>
+                    </ul>
+                `
+            },
+            blog4: {
+                title: "Suvarnaprashan Sanskar: Natural Immunity & Memory Booster for Children",
+                author: "Dr. Ankush Ashokrao Korde",
+                content: `
+                    <h3 style="color:var(--primary); margin-bottom:12px;">Ayurvedic Preventive Pediatric Care</h3>
+                    <p style="color:var(--text-secondary); line-height:1.7;">Suvarnaprashan is an ancient Ayurvedic immunization practice administered on Pushya Nakshatra days and routine monthly schedules for children from birth to 16 years.</p>
+                    <h4 style="color:var(--primary-dark); margin:18px 0 8px;"><i class="fa-solid fa-star"></i> Benefits:</h4>
+                    <ul style="color:var(--text-secondary); line-height:1.7; padding-left:20px;">
+                        <li>Enhances natural immunity and physical growth.</li>
+                        <li>Improves memory retention, concentration, and cognitive learning skills.</li>
+                        <li>Protects against frequent seasonal cold, cough, and fever infections.</li>
+                    </ul>
+                `
+            }
+        };
+
+        function openBlogModal(id) {
+            const data = articles[id];
+            if (data) {
+                document.getElementById('blogArticleContent').innerHTML =
+                    '<h2 style="color:var(--primary-dark); font-size:24px; margin-bottom:10px;">' + data.title + '</h2>' +
+                    '<p style="color:var(--primary); font-weight:700; font-size:14px; margin-bottom:20px; border-bottom:1px solid var(--border-color); padding-bottom:10px;"><i class="fa-solid fa-user-doctor"></i> ' + data.author + '</p>' +
+                    '<div>' + data.content + '</div>';
+                document.getElementById('blogArticleModal').style.display = 'flex';
+            }
+        }
+
+        function shareNative(title, text, url) {
+            if (navigator.share) {
+                navigator.share({
+                    title: title,
+                    text: text,
+                    url: url
+                }).catch(() => {});
+            } else {
+                window.open('https://api.whatsapp.com/send?text=' + encodeURIComponent(title + '\n' + text + '\n' + url), '_blank');
+            }
+        }
+
+        function copyBlogLink(btn) {
+            if (navigator.clipboard) {
+                navigator.clipboard.writeText(window.location.href).then(() => {
+                    const orig = btn.innerHTML;
+                    btn.innerHTML = '<i class="fa-solid fa-check"></i> Copied!';
+                    btn.style.background = '#10b981';
+                    setTimeout(() => {
+                        btn.innerHTML = orig;
+                        btn.style.background = '#075b75';
+                    }, 2000);
+                });
+            } else {
+                prompt('Copy this blog article link:', window.location.href);
+            }
+        }
+
+        function closeBlogModal() {
+            document.getElementById('blogArticleModal').style.display = 'none';
+        }
+    </script>
+
+
+
+<!-- UNSTOPPABLE 2-MINUTE AUTOMATIC CALL DISCONNECT ENGINE (DR. ANKUSH KORDE - 9404064640) -->
+<!-- NATIVE HTML5 & WHATSAPP DIRECT HD VIDEO CONSULTATION ENGINE (DR. ANKUSH KORDE - 9404064640) -->
+<div id="instantConsultModal" class="modal-overlay" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(15,23,42,0.95); z-index:999999; backdrop-filter:blur(8px); align-items:center; justify-content:center; padding:16px;">
+    <div class="modal-card" style="background:#ffffff; width:100%; max-width:640px; border-radius:18px; overflow:hidden; box-shadow:0 25px 50px -12px rgba(0,0,0,0.5); animation:modalSlideUp 0.3s ease-out; border:1px solid rgba(255,255,255,0.2);">
+        
+        <!-- MODAL HEADER -->
+        <div style="background:linear-gradient(135deg, #0f766e 0%, #042f2e 100%); color:#ffffff; padding:16px 20px; display:flex; justify-content:space-between; align-items:center;">
+            <div style="display:flex; align-items:center; gap:10px;">
+                <div style="width:36px; height:36px; background:#14b8a6; color:#ffffff; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:18px;">
+                    <i class="fa-solid fa-video"></i>
+                </div>
+                <div>
+                    <h3 style="margin:0; font-size:16px; font-weight:800; color:#ffffff;">Direct Doctor Video Consultation</h3>
+                    <p style="margin:2px 0 0; font-size:11px; color:#ccfbf1;">Dr. Ankush Korde Direct Line: +91 9404064640</p>
+                </div>
+            </div>
+            <button onclick="closeInstantConsultDemoModal()" style="background:rgba(255,255,255,0.15); border:none; color:#ffffff; width:32px; height:32px; border-radius:50%; cursor:pointer; font-size:16px; display:flex; align-items:center; justify-content:center;">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <!-- MODAL BODY -->
+        <div style="padding:20px;">
+            
+            <!-- STEP 1: PATIENT REGISTRATION FORM -->
+            <div id="demoConsultStep1" style="display:block;">
+                <p style="font-size:13px; color:#475569; margin-bottom:16px; text-align:center;">Fill patient details to dial & start direct video call with <strong>Dr. Ankush Ashokrao Korde (+91 9404064640)</strong></p>
+                
+                <form onsubmit="submitPatientDataAndStartCall(event)">
+                    <div style="margin-bottom:12px;">
+                        <label style="display:block; font-size:12px; font-weight:700; color:#1e293b; margin-bottom:4px;">Patient Full Name *</label>
+                        <input type="text" id="demoPatientName" required placeholder="e.g. Ramesh Sharma" style="width:100%; padding:10px 14px; border-radius:8px; border:1px solid #cbd5e1; font-size:14px; box-sizing:border-box;">
+                    </div>
+                    <div style="margin-bottom:12px;">
+                        <label style="display:block; font-size:12px; font-weight:700; color:#1e293b; margin-bottom:4px;">Mobile Number *</label>
+                        <input type="tel" id="demoPatientMobile" required pattern="[0-9]{10}" placeholder="10 Digit Mobile Number" style="width:100%; padding:10px 14px; border-radius:8px; border:1px solid #cbd5e1; font-size:14px; box-sizing:border-box;">
+                    </div>
+                    <div style="margin-bottom:16px;">
+                        <label style="display:block; font-size:12px; font-weight:700; color:#1e293b; margin-bottom:4px;">Assigned Specialist Doctor</label>
+                        <select id="demoDoctorSelect" style="width:100%; padding:10px 14px; border-radius:8px; border:1px solid #cbd5e1; font-size:14px; background:#f8fafc; font-weight:700; color:#0f766e; box-sizing:border-box;">
+                            <option value="dr_ankush">Dr. Ankush Ashokrao Korde</option>
+                        </select>
+                    </div>
+                    <div style="margin-bottom:18px;">
+                        <label style="display:block; font-size:12px; font-weight:700; color:#1e293b; margin-bottom:6px;">Choose Call Mode (Direct Dial 9404064640)</label>
+                        <div style="display:flex; gap:16px; flex-wrap:wrap;">
+                            <label style="display:flex; align-items:center; gap:6px; font-size:13px; font-weight:700; cursor:pointer; color:#0f766e;">
+                                <input type="radio" name="demoCallType" value="whatsapp" checked style="accent-color:#0f766e;"> WhatsApp Video Call (9404064640)
+                            </label>
+                            <label style="display:flex; align-items:center; gap:6px; font-size:13px; font-weight:700; cursor:pointer; color:#0284c7;">
+                                <input type="radio" name="demoCallType" value="phone" style="accent-color:#0284c7;"> Direct Phone Line (9404064640)
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" style="width:100%; background:linear-gradient(135deg, #0d9488 0%, #0f766e 100%); color:#ffffff; padding:13px; border:none; border-radius:10px; font-size:16px; font-weight:800; cursor:pointer; box-shadow:0 4px 14px rgba(13,148,136,0.35); display:flex; align-items:center; justify-content:center; gap:8px;">
+                        <i class="fa-solid fa-video" style="font-size:17px;"></i> DIAL & START VIDEO CALL (9404064640)
+                    </button>
+                </form>
+            </div>
+
+            <!-- STEP 2: ACTIVE CONSULTATION SCREEN CONNECTED TO DR. ANKUSH (9404064640) -->
+            <div id="demoConsultStep2" style="display:none; text-align:center;">
+                
+                <!-- FLASHING RED WARNING BANNER (30s Remaining) -->
+                <div id="callWarningBanner" style="display:none; background:#fef2f2; border:2px solid #ef4444; color:#991b1b; padding:12px 16px; border-radius:10px; margin-bottom:14px; font-size:14px; font-weight:900; animation:pulse 0.8s infinite;">
+                    <i class="fa-solid fa-triangle-exclamation" style="color:#ef4444; font-size:18px;"></i>
+                    WARNING: <span id="warningTimeLeft">30</span> Seconds remaining! Call will disconnect automatically at 00:00.
+                </div>
+
+                <!-- LIVE CALL CONNECTED BADGE -->
+                <div style="display:inline-flex; align-items:center; gap:8px; background:#dcfce7; color:#15803d; padding:6px 16px; border-radius:20px; font-size:13px; font-weight:800; margin-bottom:14px;">
+                    <span style="width:10px; height:10px; background:#22c55e; border-radius:50%; display:inline-block; animation:pulse 1.5s infinite;"></span>
+                    <span id="callStatusText">Dialing & Connected: Dr. Ankush Korde (9404064640)</span>
+                </div>
+
+                <!-- MAIN DISPLAY BOX WITH DR. ANKUSH VIDEO STREAM + PATIENT PIP -->
+                <div style="position:relative; width:100%; height:320px; background:#000000; border-radius:14px; overflow:hidden; margin-bottom:14px; box-shadow:0 10px 25px -5px rgba(0,0,0,0.6); border:2.5px solid #0d9488;">
+                    
+                    <!-- REAL HD DOCTOR CONSULTATION VIDEO STREAM (DR. ANKUSH KORDE) -->
+                    <video id="doctorVideoStream" autoplay loop muted playsinline style="width:100%; height:100%; object-fit:cover; display:block;" src="https://assets.mixkit.co/videos/preview/mixkit-doctor-talking-to-a-patient-in-a-video-call-42848-large.mp4">
+                    </video>
+                    
+                    <!-- OVERLAY DOCTOR BADGE & DIRECT PHONE NUMBER -->
+                    <div style="position:absolute; bottom:12px; left:12px; background:rgba(15,23,42,0.85); color:#ffffff; padding:8px 14px; border-radius:10px; text-align:left; border:1px solid rgba(255,255,255,0.2); backdrop-filter:blur(6px); max-width:65%;">
+                        <div style="display:flex; align-items:center; gap:6px;">
+                            <span style="width:8px; height:8px; background:#22c55e; border-radius:50%;"></span>
+                            <h4 style="margin:0; font-size:14px; font-weight:800; color:#ffffff;">Dr. Ankush Ashokrao Korde</h4>
+                        </div>
+                        <p style="margin:2px 0 0; font-size:11px; color:#2dd4bf; font-weight:700;">Dialed Line: +91 9404064640</p>
+                    </div>
+
+                    <!-- PATIENT PIP (PICTURE-IN-PICTURE) LOCAL SELFIE CAMERA -->
+                    <div id="patientPipBox" style="position:absolute; bottom:12px; right:12px; width:115px; height:90px; background:#000000; border-radius:10px; overflow:hidden; border:2px solid #0d9488; box-shadow:0 6px 16px rgba(0,0,0,0.6); display:block;">
+                        <video id="localVideoFeed" autoplay playsinline muted style="width:100%; height:100%; object-fit:cover; display:block;"></video>
+                        <span style="position:absolute; bottom:2px; left:4px; font-size:9px; background:rgba(0,0,0,0.7); color:#ffffff; padding:1px 4px; border-radius:3px; font-weight:700;">Your Camera</span>
+                    </div>
+
+                    <!-- 2-MINUTE COUNTDOWN TIMER BADGE -->
+                    <div style="position:absolute; top:12px; left:12px; background:rgba(15,23,42,0.88); color:#ffffff; padding:6px 14px; border-radius:20px; font-size:13px; font-weight:800; border:1.5px solid rgba(13,148,136,0.5); backdrop-filter:blur(4px);">
+                        <i class="fa-solid fa-stopwatch" style="color:#2dd4bf;"></i> <span id="demoTimer">02:00</span>
+                    </div>
+                </div>
+
+                <!-- CALL ACTION BUTTONS -->
+                <div style="display:flex; justify-content:center; gap:12px;">
+                    <a href="https://wa.me/919404064640" target="_blank" style="flex:1; background:#0f766e; color:#ffffff; padding:12px; border-radius:10px; font-size:13px; font-weight:800; text-decoration:none; display:inline-flex; align-items:center; justify-content:center; gap:6px;">
+                        <i class="fa-solid fa-rotate-right"></i> Redial 9404064640
+                    </a>
+                    <button onclick="hangupAndEndCall(true)" style="flex:1; background:#dc2626; color:#ffffff; padding:12px; border:none; border-radius:10px; font-size:13px; font-weight:800; cursor:pointer; display:inline-flex; align-items:center; justify-content:center; gap:6px;">
+                        <i class="fa-solid fa-phone-slash"></i> Hang Up Call
+                    </button>
+                </div>
+            </div>
+
+            <!-- STEP 3: CALL ENDED SUMMARY & STRICT 2-MINUTE DISCONNECT NOTIFICATION -->
+            <div id="demoConsultStep3" style="display:none; text-align:center; padding:10px 0;">
+                <div style="width:64px; height:64px; background:#fee2e2; color:#dc2626; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:30px; margin:0 auto 12px; box-shadow:0 0 20px rgba(220,38,38,0.25);">
+                    <i class="fa-solid fa-phone-slash"></i>
+                </div>
+                <h4 style="margin:0; font-size:19px; font-weight:800; color:#1e293b;">2-Minute Time Limit Expired!</h4>
+                <p style="font-size:13.5px; color:#475569; margin:6px 0 16px; font-weight:600;">The video call with <strong>Dr. Ankush Korde (9404064640)</strong> has been <strong>automatically disconnected</strong> after completing 2 minutes (120 seconds).</p>
+
+                <div style="background:#f8fafc; border:1.5px solid #e2e8f0; border-radius:12px; padding:16px; margin-bottom:18px; text-align:left;">
+                    <p style="margin:0 0 6px; font-size:14px; font-weight:800; color:#0f766e;"><i class="fa-solid fa-user-doctor"></i> Dr. Ankush Ashokrao Korde</p>
+                    <p style="margin:0 0 4px; font-size:12.5px; color:#334155;"><strong>Target Phone Line:</strong> +91 9404064640</p>
+                    <p style="margin:0; font-size:12.5px; color:#334155;"><strong>Hospital Desk:</strong> 9404064640</p>
+                </div>
+
+                <div style="display:flex; gap:12px; justify-content:center;">
+                    <button onclick="openInstantConsultDemoModal()" style="background:#0f766e; color:#ffffff; padding:12px 24px; border:none; border-radius:10px; font-size:14px; font-weight:800; cursor:pointer; display:inline-flex; align-items:center; gap:8px; box-shadow:0 4px 12px rgba(15,118,110,0.3);">
+                        <i class="fa-solid fa-rotate-right"></i> Redial 2-Minute Call
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<script>
+// STRICT 2-MINUTE (120 SECONDS) AUTOMATIC DISCONNECT ENGINE
+let demoTimerInterval = null;
+let demoTimeSeconds = 120; // 2 Minutes
+let localMediaStream = null;
+
+window.openInstantConsultDemoModal = function() {
+    const modal = document.getElementById("instantConsultModal");
+    if (modal) {
+        modal.style.display = "flex";
+        document.getElementById("demoConsultStep1").style.display = "block";
+        document.getElementById("demoConsultStep2").style.display = "none";
+        document.getElementById("demoConsultStep3").style.display = "none";
+    }
+};
+
+window.closeInstantConsultDemoModal = function() {
+    hangupAndEndCall(false);
+    const modal = document.getElementById("instantConsultModal");
+    if (modal) modal.style.display = "none";
+};
+
+// WHEN PATIENT FILLS FORM & SUBMITS -> DIAL 9404064640 & START 2-MIN TIMER IMMEDIATELY
+function submitPatientDataAndStartCall(e) {
+    if (e) e.preventDefault();
+    
+    const pName = document.getElementById("demoPatientName").value;
+    const pMobile = document.getElementById("demoPatientMobile").value;
+    if (!pName || !pMobile) {
+        alert("Please enter patient name and mobile number.");
+        return;
+    }
+
+    const callTypeRadios = document.getElementsByName("demoCallType");
+    let callType = "whatsapp";
+    for (let r of callTypeRadios) {
+        if (r.checked) callType = r.value;
+    }
+
+    document.getElementById("demoConsultStep1").style.display = "none";
+    document.getElementById("demoConsultStep2").style.display = "block";
+    document.getElementById("demoConsultStep3").style.display = "none";
+    document.getElementById("callWarningBanner").style.display = "none";
+
+    // Play doctor video stream loop
+    const docVid = document.getElementById("doctorVideoStream");
+    if (docVid) {
+        docVid.play().catch(function(err){ console.log("Doctor video autoplay:", err); });
+    }
+
+    // ALWAYS DIAL & CONNECT TO DR. ANKUSH KORDE LINE: 9404064640
+    if (callType === 'phone') {
+        window.location.href = "tel:9404064640";
+    } else {
+        window.open("https://wa.me/919404064640", "_blank");
+    }
+
+    // NATIVE HTML5 WEBRTC HD CAMERA ACCESS FOR PATIENT PIP SELFIE FEED
+    if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+        navigator.mediaDevices.getUserMedia({ video: { width: { ideal: 640 }, height: { ideal: 480 } }, audio: true })
+            .then(function(stream) {
+                localMediaStream = stream;
+                const videoElem = document.getElementById("localVideoFeed");
+                if (videoElem) {
+                    videoElem.srcObject = stream;
+                    videoElem.style.display = "block";
+                }
+            })
+            .catch(function(err) {
+                console.log("Native camera stream permission/fallback:", err);
+            });
+    }
+
+    start2MinCallTimer();
+}
+
+function start2MinCallTimer() {
+    demoTimeSeconds = 120; // 2 Minutes
+    updateDemoTimerDisplay();
+
+    if (demoTimerInterval) clearInterval(demoTimerInterval);
+    demoTimerInterval = setInterval(function() {
+        demoTimeSeconds--;
+        updateDemoTimerDisplay();
+
+        // 30 SECONDS REMAINING: FLASHING RED WARNING BANNER + CONTINUOUS AUDIO BEEP
+        if (demoTimeSeconds === 30) {
+            const warningElem = document.getElementById("callWarningBanner");
+            if (warningElem) warningElem.style.display = "block";
+            playWarningBeepSound();
+        }
+
+        // 0 SECONDS: FORCE AUTOMATIC CALL DISCONNECTION & ALARM SOUND
+        if (demoTimeSeconds <= 0) {
+            clearInterval(demoTimerInterval);
+            playDisconnectAlarmSound();
+            hangupAndEndCall(true);
+        }
+    }, 1000);
+}
+
+function updateDemoTimerDisplay() {
+    const mins = strPadLeft(Math.floor(demoTimeSeconds / 60), '0', 2);
+    const secs = strPadLeft(demoTimeSeconds % 60, '0', 2);
+    const timerElem = document.getElementById("demoTimer");
+    const warningLeftElem = document.getElementById("warningTimeLeft");
+    
+    if (timerElem) timerElem.innerText = mins + ":" + secs;
+    if (warningLeftElem) warningLeftElem.innerText = secs;
+}
+
+function strPadLeft(string, pad, length) {
+    return (new Array(length + 1).join(pad) + string).slice(-length);
+}
+
+function playWarningBeepSound() {
+    try {
+        const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        function beep(freq, duration, delay) {
+            setTimeout(function() {
+                const osc = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+                osc.type = 'sine';
+                osc.frequency.value = freq;
+                gain.gain.value = 0.4;
+                osc.connect(gain);
+                gain.connect(audioCtx.destination);
+                osc.start();
+                osc.stop(audioCtx.currentTime + (duration / 1000));
+            }, delay);
+        }
+        beep(880, 200, 0);
+        beep(880, 200, 300);
+        beep(880, 400, 600);
+    } catch(e) {
+        console.log("Audio alert playback:", e);
+    }
+}
+
+function playDisconnectAlarmSound() {
+    try {
+        const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        function beep(freq, duration, delay) {
+            setTimeout(function() {
+                const osc = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+                osc.type = 'sawtooth';
+                osc.frequency.value = freq;
+                gain.gain.value = 0.5;
+                osc.connect(gain);
+                gain.connect(audioCtx.destination);
+                osc.start();
+                osc.stop(audioCtx.currentTime + (duration / 1000));
+            }, delay);
+        }
+        beep(440, 300, 0);
+        beep(330, 300, 350);
+        beep(220, 500, 700);
+    } catch(e) {
+        console.log("Disconnect alarm playback:", e);
+    }
+}
+
+function hangupAndEndCall(showEndStep) {
+    if (demoTimerInterval) {
+        clearInterval(demoTimerInterval);
+        demoTimerInterval = null;
+    }
+    
+    // STOP DOCTOR VIDEO STREAM
+    const docVid = document.getElementById("doctorVideoStream");
+    if (docVid) {
+        docVid.pause();
+    }
+
+    // STOP LOCAL WEBCAM TRACKS IMMEDIATELY
+    if (localMediaStream) {
+        localMediaStream.getTracks().forEach(track => track.stop());
+        localMediaStream = null;
+    }
+    
+    const videoElem = document.getElementById("localVideoFeed");
+    if (videoElem) {
+        videoElem.srcObject = null;
+    }
+
+    const warningElem = document.getElementById("callWarningBanner");
+    if (warningElem) warningElem.style.display = "none";
+
+    if (showEndStep) {
+        document.getElementById("demoConsultStep1").style.display = "none";
+        document.getElementById("demoConsultStep2").style.display = "none";
+        document.getElementById("demoConsultStep3").style.display = "block";
+    }
+}
+</script>
+
+
+
+
+
+
+
+<script type="text/javascript">
+function googleTranslateElementInit() {
+  new google.translate.TranslateElement({
+    pageLanguage: 'en',
+    includedLanguages: 'en,hi,mr',
+    autoDisplay: false
+  }, 'google_translate_element');
+}
+</script>
+<script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+<script src="js/chatbot.js"></script>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        fetch('GetContentServlet?type=blogs')
+            .then(res => res.json())
+            .then(blogs => {
+                const container = document.getElementById('dynamicBlogsContainer');
+                if (!container || !blogs || blogs.length <= 3) return;
+                blogs.slice(3).forEach(b => {
+                    const card = document.createElement('div');
+                    card.className = 'blog-card';
+                    card.style.background = '#ffffff';
+                    card.style.borderRadius = '14px';
+                    card.style.overflow = 'hidden';
+                    card.style.boxShadow = '0 4px 18px rgba(0,0,0,0.08)';
+                    card.style.border = '1px solid #e2e8f0';
+                    card.innerHTML = `
+                        <div style="background:linear-gradient(135deg, #075b75 0%, #0d9488 100%); padding:20px 24px; color:#ffffff;">
+                            <span style="display:inline-block; padding:3px 10px; border-radius:12px; font-size:11.5px; font-weight:700; background:rgba(255,255,255,0.22);"><i class="fa-solid fa-tag"></i> ${b.category}</span>
+                            <h3 style="font-size:19px; font-weight:800; margin:10px 0 4px; line-height:1.3;">${b.title}</h3>
+                            <p style="font-size:12.5px; opacity:0.9; margin:0; color:#ccfbf1;"><i class="fa-solid fa-user-doctor"></i> ${b.author}</p>
+                        </div>
+                        <div style="padding:22px;">
+                            <p style="color:#475569; font-size:14px; line-height:1.65; margin-bottom:14px;">${b.excerpt}</p>
+                            <div style="background:#f8fafc; border-left:4px solid #0d9488; padding:14px; border-radius:8px; font-size:13.5px; color:#334155; line-height:1.7; margin-bottom:16px; max-height:220px; overflow-y:auto; white-space:pre-wrap;">${b.content}</div>
+                            <div style="border-top:1px solid #e2e8f0; padding-top:14px; display:flex; justify-content:space-between; align-items:center;">
+                                <span style="font-size:12.5px; color:#64748b; font-weight:600;"><i class="fa-solid fa-clock"></i> ${b.read_time || '5 Min Read'}</span>
+                                <a href="appointment.html" class="btn" style="background:#075b75; color:#ffffff; padding:6px 14px; font-size:12.5px; text-decoration:none; border-radius:6px; font-weight:700;"><i class="fa-solid fa-calendar-check"></i> Book OPD</a>
+                            </div>
+                        </div>
+                    `;
+                    container.appendChild(card);
+                });
+            })
+            .catch(e => console.log('Blog loader:', e));
+    });
+    </script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

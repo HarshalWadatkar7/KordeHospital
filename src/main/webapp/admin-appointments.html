@@ -1,0 +1,438 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Appointments | Korde Multispeciality Hospital</title>
+
+    <link rel="stylesheet" href="css/style.css?v=23.0">
+
+</head>
+
+<body>
+
+<header style="background:#075b75; color:white; padding:10px 3%; display:flex; justify-content:space-between; align-items:center; position:sticky; top:0; z-index:1000; box-shadow:0 4px 16px rgba(0,0,0,0.12);">
+    <div style="display:flex; align-items:center; gap:12px;">
+        <div style="width:40px; height:40px; background:white; border-radius:10px; display:flex; align-items:center; justify-content:center; padding:3px; box-shadow:0 2px 8px rgba(0,0,0,0.15); box-sizing:border-box;"><img src="images/korde-logo.png" alt="Korde Hospital Logo" style="width:100%; height:100%; object-fit:contain; border-radius:7px;"></div>
+        <div>
+            <h1 style="font-size:18px; font-weight:800; color:white; margin:0; text-transform:uppercase; letter-spacing:-0.2px;">KORDE MULTISPECIALITY</h1>
+            <p style="font-size:11px; color:#bfeaf4; margin:1px 0 0; font-weight:600; text-transform:uppercase; letter-spacing:0.3px;">MOTHER & CHILD CARE UNIT | Warud</p>
+        </div>
+    </div>
+    <button class="menu-toggle" id="menuToggle" onclick="toggleMobileMenu(event)" aria-label="Toggle Navigation">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+    <nav id="mainNav">
+        <a href="AdminDashboardServlet" style="color:#ffffff; text-decoration:none; padding:7px 11px; font-size:13px; font-weight:600; display:inline-flex; align-items:center; gap:6px;"><i class="fa-solid fa-chart-line"></i> Admin Dashboard</a>
+        <a href="AdminAppointmentsServlet" style="color:#ffffff; text-decoration:none; padding:7px 11px; background:rgba(255,255,255,0.22); border-radius:8px; font-size:13px; font-weight:600; display:inline-flex; align-items:center; gap:6px;"><i class="fa-solid fa-calendar-check"></i> Appointments</a>
+        <a href="PatientListServlet" style="color:#ffffff; text-decoration:none; padding:7px 11px; font-size:13px; font-weight:600; display:inline-flex; align-items:center; gap:6px;"><i class="fa-solid fa-users"></i> Patient Records</a>
+        <a href="patient-entry.html" style="color:#ffffff; text-decoration:none; padding:7px 11px; font-size:13px; font-weight:600; display:inline-flex; align-items:center; gap:6px;"><i class="fa-solid fa-user-plus"></i> New Patient Registration</a>
+        <a href="MedicalVisitListServlet" style="color:#ffffff; text-decoration:none; padding:7px 11px; font-size:13px; font-weight:600; display:inline-flex; align-items:center; gap:6px;"><i class="fa-solid fa-notes-medical"></i> Medical Visit Records</a>
+        <a href="index.html" style="color:#ffffff; text-decoration:none; padding:7px 11px; font-size:13px; font-weight:600; display:inline-flex; align-items:center; gap:6px;"><i class="fa-solid fa-house"></i> Main Website Home</a>
+        <a href="AdminLogoutServlet" style="background:white; color:#075b75; text-decoration:none; padding:7px 14px; border-radius:8px; font-size:13px; font-weight:700; display:inline-flex; align-items:center; gap:6px; margin-left:6px;"><i class="fa-solid fa-right-from-bracket"></i> Logout</a>
+    </nav>
+</header>
+
+
+    <section class="section">
+
+        <h2>Hospital Appointments</h2>
+
+        <p>
+            View submitted appointment requests.
+        </p>
+
+        <br>
+
+        <a href="AdminAppointmentsServlet" class="btn">
+            View Appointments
+        </a>
+
+    </section>
+
+
+        <footer>
+        <div style="text-align:center; padding:15px 20px;">
+            <p style="margin:0; font-size:13px; color:#ffffff; font-weight:700;">&copy; KORDE MULTISPECIALITY MOTHER & CHILD CARE UNIT | Admin Patient Registration System</p>
+            <p style="margin:4px 0 0; font-size:12px; color:#bfeaf4;">Warud, District Amravati, Maharashtra | Hospital Reg. No.: WMC/NCR-95/2023</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+
+
+
+<!-- UNSTOPPABLE 2-MINUTE AUTOMATIC CALL DISCONNECT ENGINE (DR. ANKUSH KORDE - 9404064640) -->
+<!-- NATIVE HTML5 & WHATSAPP DIRECT HD VIDEO CONSULTATION ENGINE (DR. ANKUSH KORDE - 9404064640) -->
+<div id="instantConsultModal" class="modal-overlay" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(15,23,42,0.95); z-index:999999; backdrop-filter:blur(8px); align-items:center; justify-content:center; padding:16px;">
+    <div class="modal-card" style="background:#ffffff; width:100%; max-width:640px; border-radius:18px; overflow:hidden; box-shadow:0 25px 50px -12px rgba(0,0,0,0.5); animation:modalSlideUp 0.3s ease-out; border:1px solid rgba(255,255,255,0.2);">
+        
+        <!-- MODAL HEADER -->
+        <div style="background:linear-gradient(135deg, #0f766e 0%, #042f2e 100%); color:#ffffff; padding:16px 20px; display:flex; justify-content:space-between; align-items:center;">
+            <div style="display:flex; align-items:center; gap:10px;">
+                <div style="width:36px; height:36px; background:#14b8a6; color:#ffffff; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:18px;">
+                    <i class="fa-solid fa-video"></i>
+                </div>
+                <div>
+                    <h3 style="margin:0; font-size:16px; font-weight:800; color:#ffffff;">Direct Doctor Video Consultation</h3>
+                    <p style="margin:2px 0 0; font-size:11px; color:#ccfbf1;">Dr. Ankush Korde Direct Line: +91 9404064640</p>
+                </div>
+            </div>
+            <button onclick="closeInstantConsultDemoModal()" style="background:rgba(255,255,255,0.15); border:none; color:#ffffff; width:32px; height:32px; border-radius:50%; cursor:pointer; font-size:16px; display:flex; align-items:center; justify-content:center;">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <!-- MODAL BODY -->
+        <div style="padding:20px;">
+            
+            <!-- STEP 1: PATIENT REGISTRATION FORM -->
+            <div id="demoConsultStep1" style="display:block;">
+                <p style="font-size:13px; color:#475569; margin-bottom:16px; text-align:center;">Fill patient details to dial & start direct video call with <strong>Dr. Ankush Ashokrao Korde (+91 9404064640)</strong></p>
+                
+                <form onsubmit="submitPatientDataAndStartCall(event)">
+                    <div style="margin-bottom:12px;">
+                        <label style="display:block; font-size:12px; font-weight:700; color:#1e293b; margin-bottom:4px;">Patient Full Name *</label>
+                        <input type="text" id="demoPatientName" required placeholder="e.g. Ramesh Sharma" style="width:100%; padding:10px 14px; border-radius:8px; border:1px solid #cbd5e1; font-size:14px; box-sizing:border-box;">
+                    </div>
+                    <div style="margin-bottom:12px;">
+                        <label style="display:block; font-size:12px; font-weight:700; color:#1e293b; margin-bottom:4px;">Mobile Number *</label>
+                        <input type="tel" id="demoPatientMobile" required pattern="[0-9]{10}" placeholder="10 Digit Mobile Number" style="width:100%; padding:10px 14px; border-radius:8px; border:1px solid #cbd5e1; font-size:14px; box-sizing:border-box;">
+                    </div>
+                    <div style="margin-bottom:16px;">
+                        <label style="display:block; font-size:12px; font-weight:700; color:#1e293b; margin-bottom:4px;">Assigned Specialist Doctor</label>
+                        <select id="demoDoctorSelect" style="width:100%; padding:10px 14px; border-radius:8px; border:1px solid #cbd5e1; font-size:14px; background:#f8fafc; font-weight:700; color:#0f766e; box-sizing:border-box;">
+                            <option value="dr_ankush">Dr. Ankush Ashokrao Korde</option>
+                        </select>
+                    </div>
+                    <div style="margin-bottom:18px;">
+                        <label style="display:block; font-size:12px; font-weight:700; color:#1e293b; margin-bottom:6px;">Choose Call Mode (Direct Dial 9404064640)</label>
+                        <div style="display:flex; gap:16px; flex-wrap:wrap;">
+                            <label style="display:flex; align-items:center; gap:6px; font-size:13px; font-weight:700; cursor:pointer; color:#0f766e;">
+                                <input type="radio" name="demoCallType" value="whatsapp" checked style="accent-color:#0f766e;"> WhatsApp Video Call (9404064640)
+                            </label>
+                            <label style="display:flex; align-items:center; gap:6px; font-size:13px; font-weight:700; cursor:pointer; color:#0284c7;">
+                                <input type="radio" name="demoCallType" value="phone" style="accent-color:#0284c7;"> Direct Phone Line (9404064640)
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" style="width:100%; background:linear-gradient(135deg, #0d9488 0%, #0f766e 100%); color:#ffffff; padding:13px; border:none; border-radius:10px; font-size:16px; font-weight:800; cursor:pointer; box-shadow:0 4px 14px rgba(13,148,136,0.35); display:flex; align-items:center; justify-content:center; gap:8px;">
+                        <i class="fa-solid fa-video" style="font-size:17px;"></i> DIAL & START VIDEO CALL (9404064640)
+                    </button>
+                </form>
+            </div>
+
+            <!-- STEP 2: ACTIVE CONSULTATION SCREEN CONNECTED TO DR. ANKUSH (9404064640) -->
+            <div id="demoConsultStep2" style="display:none; text-align:center;">
+                
+                <!-- FLASHING RED WARNING BANNER (30s Remaining) -->
+                <div id="callWarningBanner" style="display:none; background:#fef2f2; border:2px solid #ef4444; color:#991b1b; padding:12px 16px; border-radius:10px; margin-bottom:14px; font-size:14px; font-weight:900; animation:pulse 0.8s infinite;">
+                    <i class="fa-solid fa-triangle-exclamation" style="color:#ef4444; font-size:18px;"></i>
+                    WARNING: <span id="warningTimeLeft">30</span> Seconds remaining! Call will disconnect automatically at 00:00.
+                </div>
+
+                <!-- LIVE CALL CONNECTED BADGE -->
+                <div style="display:inline-flex; align-items:center; gap:8px; background:#dcfce7; color:#15803d; padding:6px 16px; border-radius:20px; font-size:13px; font-weight:800; margin-bottom:14px;">
+                    <span style="width:10px; height:10px; background:#22c55e; border-radius:50%; display:inline-block; animation:pulse 1.5s infinite;"></span>
+                    <span id="callStatusText">Dialing & Connected: Dr. Ankush Korde (9404064640)</span>
+                </div>
+
+                <!-- MAIN DISPLAY BOX WITH DR. ANKUSH VIDEO STREAM + PATIENT PIP -->
+                <div style="position:relative; width:100%; height:320px; background:#000000; border-radius:14px; overflow:hidden; margin-bottom:14px; box-shadow:0 10px 25px -5px rgba(0,0,0,0.6); border:2.5px solid #0d9488;">
+                    
+                    <!-- REAL HD DOCTOR CONSULTATION VIDEO STREAM (DR. ANKUSH KORDE) -->
+                    <video id="doctorVideoStream" autoplay loop muted playsinline style="width:100%; height:100%; object-fit:cover; display:block;" src="https://assets.mixkit.co/videos/preview/mixkit-doctor-talking-to-a-patient-in-a-video-call-42848-large.mp4">
+                    </video>
+                    
+                    <!-- OVERLAY DOCTOR BADGE & DIRECT PHONE NUMBER -->
+                    <div style="position:absolute; bottom:12px; left:12px; background:rgba(15,23,42,0.85); color:#ffffff; padding:8px 14px; border-radius:10px; text-align:left; border:1px solid rgba(255,255,255,0.2); backdrop-filter:blur(6px); max-width:65%;">
+                        <div style="display:flex; align-items:center; gap:6px;">
+                            <span style="width:8px; height:8px; background:#22c55e; border-radius:50%;"></span>
+                            <h4 style="margin:0; font-size:14px; font-weight:800; color:#ffffff;">Dr. Ankush Ashokrao Korde</h4>
+                        </div>
+                        <p style="margin:2px 0 0; font-size:11px; color:#2dd4bf; font-weight:700;">Dialed Line: +91 9404064640</p>
+                    </div>
+
+                    <!-- PATIENT PIP (PICTURE-IN-PICTURE) LOCAL SELFIE CAMERA -->
+                    <div id="patientPipBox" style="position:absolute; bottom:12px; right:12px; width:115px; height:90px; background:#000000; border-radius:10px; overflow:hidden; border:2px solid #0d9488; box-shadow:0 6px 16px rgba(0,0,0,0.6); display:block;">
+                        <video id="localVideoFeed" autoplay playsinline muted style="width:100%; height:100%; object-fit:cover; display:block;"></video>
+                        <span style="position:absolute; bottom:2px; left:4px; font-size:9px; background:rgba(0,0,0,0.7); color:#ffffff; padding:1px 4px; border-radius:3px; font-weight:700;">Your Camera</span>
+                    </div>
+
+                    <!-- 2-MINUTE COUNTDOWN TIMER BADGE -->
+                    <div style="position:absolute; top:12px; left:12px; background:rgba(15,23,42,0.88); color:#ffffff; padding:6px 14px; border-radius:20px; font-size:13px; font-weight:800; border:1.5px solid rgba(13,148,136,0.5); backdrop-filter:blur(4px);">
+                        <i class="fa-solid fa-stopwatch" style="color:#2dd4bf;"></i> <span id="demoTimer">02:00</span>
+                    </div>
+                </div>
+
+                <!-- CALL ACTION BUTTONS -->
+                <div style="display:flex; justify-content:center; gap:12px;">
+                    <a href="https://wa.me/919404064640" target="_blank" style="flex:1; background:#0f766e; color:#ffffff; padding:12px; border-radius:10px; font-size:13px; font-weight:800; text-decoration:none; display:inline-flex; align-items:center; justify-content:center; gap:6px;">
+                        <i class="fa-solid fa-rotate-right"></i> Redial 9404064640
+                    </a>
+                    <button onclick="hangupAndEndCall(true)" style="flex:1; background:#dc2626; color:#ffffff; padding:12px; border:none; border-radius:10px; font-size:13px; font-weight:800; cursor:pointer; display:inline-flex; align-items:center; justify-content:center; gap:6px;">
+                        <i class="fa-solid fa-phone-slash"></i> Hang Up Call
+                    </button>
+                </div>
+            </div>
+
+            <!-- STEP 3: CALL ENDED SUMMARY & STRICT 2-MINUTE DISCONNECT NOTIFICATION -->
+            <div id="demoConsultStep3" style="display:none; text-align:center; padding:10px 0;">
+                <div style="width:64px; height:64px; background:#fee2e2; color:#dc2626; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:30px; margin:0 auto 12px; box-shadow:0 0 20px rgba(220,38,38,0.25);">
+                    <i class="fa-solid fa-phone-slash"></i>
+                </div>
+                <h4 style="margin:0; font-size:19px; font-weight:800; color:#1e293b;">2-Minute Time Limit Expired!</h4>
+                <p style="font-size:13.5px; color:#475569; margin:6px 0 16px; font-weight:600;">The video call with <strong>Dr. Ankush Korde (9404064640)</strong> has been <strong>automatically disconnected</strong> after completing 2 minutes (120 seconds).</p>
+
+                <div style="background:#f8fafc; border:1.5px solid #e2e8f0; border-radius:12px; padding:16px; margin-bottom:18px; text-align:left;">
+                    <p style="margin:0 0 6px; font-size:14px; font-weight:800; color:#0f766e;"><i class="fa-solid fa-user-doctor"></i> Dr. Ankush Ashokrao Korde</p>
+                    <p style="margin:0 0 4px; font-size:12.5px; color:#334155;"><strong>Target Phone Line:</strong> +91 9404064640</p>
+                    <p style="margin:0; font-size:12.5px; color:#334155;"><strong>Hospital Desk:</strong> 9404064640</p>
+                </div>
+
+                <div style="display:flex; gap:12px; justify-content:center;">
+                    <button onclick="openInstantConsultDemoModal()" style="background:#0f766e; color:#ffffff; padding:12px 24px; border:none; border-radius:10px; font-size:14px; font-weight:800; cursor:pointer; display:inline-flex; align-items:center; gap:8px; box-shadow:0 4px 12px rgba(15,118,110,0.3);">
+                        <i class="fa-solid fa-rotate-right"></i> Redial 2-Minute Call
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<script>
+// STRICT 2-MINUTE (120 SECONDS) AUTOMATIC DISCONNECT ENGINE
+let demoTimerInterval = null;
+let demoTimeSeconds = 120; // 2 Minutes
+let localMediaStream = null;
+
+window.openInstantConsultDemoModal = function() {
+    const modal = document.getElementById("instantConsultModal");
+    if (modal) {
+        modal.style.display = "flex";
+        document.getElementById("demoConsultStep1").style.display = "block";
+        document.getElementById("demoConsultStep2").style.display = "none";
+        document.getElementById("demoConsultStep3").style.display = "none";
+    }
+};
+
+window.closeInstantConsultDemoModal = function() {
+    hangupAndEndCall(false);
+    const modal = document.getElementById("instantConsultModal");
+    if (modal) modal.style.display = "none";
+};
+
+// WHEN PATIENT FILLS FORM & SUBMITS -> DIAL 9404064640 & START 2-MIN TIMER IMMEDIATELY
+function submitPatientDataAndStartCall(e) {
+    if (e) e.preventDefault();
+    
+    const pName = document.getElementById("demoPatientName").value;
+    const pMobile = document.getElementById("demoPatientMobile").value;
+    if (!pName || !pMobile) {
+        alert("Please enter patient name and mobile number.");
+        return;
+    }
+
+    const callTypeRadios = document.getElementsByName("demoCallType");
+    let callType = "whatsapp";
+    for (let r of callTypeRadios) {
+        if (r.checked) callType = r.value;
+    }
+
+    document.getElementById("demoConsultStep1").style.display = "none";
+    document.getElementById("demoConsultStep2").style.display = "block";
+    document.getElementById("demoConsultStep3").style.display = "none";
+    document.getElementById("callWarningBanner").style.display = "none";
+
+    // Play doctor video stream loop
+    const docVid = document.getElementById("doctorVideoStream");
+    if (docVid) {
+        docVid.play().catch(function(err){ console.log("Doctor video autoplay:", err); });
+    }
+
+    // ALWAYS DIAL & CONNECT TO DR. ANKUSH KORDE LINE: 9404064640
+    if (callType === 'phone') {
+        window.location.href = "tel:9404064640";
+    } else {
+        window.open("https://wa.me/919404064640", "_blank");
+    }
+
+    // NATIVE HTML5 WEBRTC HD CAMERA ACCESS FOR PATIENT PIP SELFIE FEED
+    if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+        navigator.mediaDevices.getUserMedia({ video: { width: { ideal: 640 }, height: { ideal: 480 } }, audio: true })
+            .then(function(stream) {
+                localMediaStream = stream;
+                const videoElem = document.getElementById("localVideoFeed");
+                if (videoElem) {
+                    videoElem.srcObject = stream;
+                    videoElem.style.display = "block";
+                }
+            })
+            .catch(function(err) {
+                console.log("Native camera stream permission/fallback:", err);
+            });
+    }
+
+    start2MinCallTimer();
+}
+
+function start2MinCallTimer() {
+    demoTimeSeconds = 120; // 2 Minutes
+    updateDemoTimerDisplay();
+
+    if (demoTimerInterval) clearInterval(demoTimerInterval);
+    demoTimerInterval = setInterval(function() {
+        demoTimeSeconds--;
+        updateDemoTimerDisplay();
+
+        // 30 SECONDS REMAINING: FLASHING RED WARNING BANNER + CONTINUOUS AUDIO BEEP
+        if (demoTimeSeconds === 30) {
+            const warningElem = document.getElementById("callWarningBanner");
+            if (warningElem) warningElem.style.display = "block";
+            playWarningBeepSound();
+        }
+
+        // 0 SECONDS: FORCE AUTOMATIC CALL DISCONNECTION & ALARM SOUND
+        if (demoTimeSeconds <= 0) {
+            clearInterval(demoTimerInterval);
+            playDisconnectAlarmSound();
+            hangupAndEndCall(true);
+        }
+    }, 1000);
+}
+
+function updateDemoTimerDisplay() {
+    const mins = strPadLeft(Math.floor(demoTimeSeconds / 60), '0', 2);
+    const secs = strPadLeft(demoTimeSeconds % 60, '0', 2);
+    const timerElem = document.getElementById("demoTimer");
+    const warningLeftElem = document.getElementById("warningTimeLeft");
+    
+    if (timerElem) timerElem.innerText = mins + ":" + secs;
+    if (warningLeftElem) warningLeftElem.innerText = secs;
+}
+
+function strPadLeft(string, pad, length) {
+    return (new Array(length + 1).join(pad) + string).slice(-length);
+}
+
+function playWarningBeepSound() {
+    try {
+        const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        function beep(freq, duration, delay) {
+            setTimeout(function() {
+                const osc = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+                osc.type = 'sine';
+                osc.frequency.value = freq;
+                gain.gain.value = 0.4;
+                osc.connect(gain);
+                gain.connect(audioCtx.destination);
+                osc.start();
+                osc.stop(audioCtx.currentTime + (duration / 1000));
+            }, delay);
+        }
+        beep(880, 200, 0);
+        beep(880, 200, 300);
+        beep(880, 400, 600);
+    } catch(e) {
+        console.log("Audio alert playback:", e);
+    }
+}
+
+function playDisconnectAlarmSound() {
+    try {
+        const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        function beep(freq, duration, delay) {
+            setTimeout(function() {
+                const osc = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+                osc.type = 'sawtooth';
+                osc.frequency.value = freq;
+                gain.gain.value = 0.5;
+                osc.connect(gain);
+                gain.connect(audioCtx.destination);
+                osc.start();
+                osc.stop(audioCtx.currentTime + (duration / 1000));
+            }, delay);
+        }
+        beep(440, 300, 0);
+        beep(330, 300, 350);
+        beep(220, 500, 700);
+    } catch(e) {
+        console.log("Disconnect alarm playback:", e);
+    }
+}
+
+function hangupAndEndCall(showEndStep) {
+    if (demoTimerInterval) {
+        clearInterval(demoTimerInterval);
+        demoTimerInterval = null;
+    }
+    
+    // STOP DOCTOR VIDEO STREAM
+    const docVid = document.getElementById("doctorVideoStream");
+    if (docVid) {
+        docVid.pause();
+    }
+
+    // STOP LOCAL WEBCAM TRACKS IMMEDIATELY
+    if (localMediaStream) {
+        localMediaStream.getTracks().forEach(track => track.stop());
+        localMediaStream = null;
+    }
+    
+    const videoElem = document.getElementById("localVideoFeed");
+    if (videoElem) {
+        videoElem.srcObject = null;
+    }
+
+    const warningElem = document.getElementById("callWarningBanner");
+    if (warningElem) warningElem.style.display = "none";
+
+    if (showEndStep) {
+        document.getElementById("demoConsultStep1").style.display = "none";
+        document.getElementById("demoConsultStep2").style.display = "none";
+        document.getElementById("demoConsultStep3").style.display = "block";
+    }
+}
+</script>
+
+
+
+
+
+
+
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

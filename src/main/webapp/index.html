@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KORDE MULTISPECIALITY MOTHER & CHILD CARE UNIT | Warud</title>
+    <link rel="stylesheet" href="css/style.css?v=26.0">
+</head>
+<body>
+
+        <!-- TOP HEADER BAR WITH REAL-TIME OPD INDICATOR & SOCIAL LINKS -->
+    <div class="top-header-bar">
+        <div class="top-header-info">
+            <span><i class="fa-solid fa-hospital"></i> Reg No: WMC/NCR-95/2023</span>
+            <span><i class="fa-solid fa-location-dot"></i> Indira Chowk, Warud - 444906</span>
+            <a href="tel:9403106464"><i class="fa-solid fa-phone-volume"></i> OPD Desk: 9403106464</a>
+            <a href="tel:9404064640"><i class="fa-solid fa-user-doctor"></i> Dr. Ankush: 9404064640</a>
+            <a href="tel:9404064640"><i class="fa-solid fa-user-doctor"></i> Dr. Shweta: 9404064640</a>
+        </div>
+        <div class="top-header-right">
+            <div id="google_translate_element"></div>
+            <a href="https://wa.me/919403106464" target="_blank" title="WhatsApp" style="color:#25d366; font-size:16px; margin-right:4px;"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://www.instagram.com" target="_blank" title="Instagram" style="color:#e1306c; font-size:16px; margin-right:4px;"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.facebook.com/share/14ws848YgEJ/" target="_blank" title="Facebook" style="color:#1877f2; font-size:16px; margin-right:8px;"><i class="fa-brands fa-facebook"></i></a>
+            <span id="liveOpdStatus" class="live-opd-badge">
+                <span class="live-dot"></span> Checking Live OPD Hours...
+            </span>
+        </div>
+    </div>
+
+        <!-- MAIN HEADER -->
+    <header>
+        <a href="index.html" class="logo" style="display:flex; align-items:center; gap:12px; text-decoration:none; flex-shrink:0;">
+            <div class="logo-icon" style="width:46px; height:46px; min-width:46px; max-width:46px; min-height:46px; max-height:46px; background:#ffffff; border-radius:10px; display:flex; align-items:center; justify-content:center; padding:3px; box-shadow:0 3px 10px rgba(0,0,0,0.18); overflow:hidden; box-sizing:border-box; flex-shrink:0;">
+                <img src="images/korde-logo.png" alt="Korde Multispeciality Hospital Logo" style="width:40px; height:40px; max-width:40px; max-height:40px; object-fit:contain; display:block;">
+            </div>
+            <div class="logo-text">
+                <h1 style="font-size:18px; font-weight:800; color:#ffffff; margin:0; line-height:1.15; text-transform:uppercase; letter-spacing:-0.2px;">KORDE MULTISPECIALITY</h1>
+                <p style="font-size:11px; color:#bfeaf4; margin:2px 0 0; font-weight:700; text-transform:uppercase; letter-spacing:0.4px;">MOTHER &amp; CHILD CARE UNIT</p>
+                <span style="font-size:9.5px; color:#a5f3fc; opacity:0.9; letter-spacing:0.3px; display:block; line-height:1.2;">Warud, Dist. Amravati</span>
+            </div>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" onclick="toggleMobileMenu(event)" aria-label="Toggle Navigation">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <nav id="mainNav">
+            <a href="index.html"><i class="fa-solid fa-house"></i> Home</a>
+            <a href="about.html"><i class="fa-solid fa-hospital-user"></i> About</a>
+            <a href="doctors.html"><i class="fa-solid fa-user-doctor"></i> Doctors</a>
+            <a href="services.html"><i class="fa-solid fa-stethoscope"></i> Services</a>
+            <a href="blog.html"><i class="fa-solid fa-newspaper"></i> Health Blog</a>
+            <a href="appointment.html"><i class="fa-solid fa-calendar-check"></i> Book OPD</a>
+            <a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact Us</a>
+        </nav>
+    </header>
+
+    
+
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content" style="background: rgba(4, 52, 68, 0.88) !important; backdrop-filter: blur(16px) !important; -webkit-backdrop-filter: blur(16px) !important; border: 2px solid rgba(255, 255, 255, 0.25) !important; border-radius: 22px !important; padding: 36px 40px !important; box-shadow: 0 25px 60px rgba(0, 0, 0, 0.45) !important;">
+                <span class="hero-label"><i class="fa-solid fa-baby-carriage"></i> Mother & Child Unit</span>
+                <h1>KORDE MULTISPECIALITY MOTHER & CHILD CARE UNIT</h1>
+                <p>Advanced medical healthcare for infants, children, mothers, and women in Warud, District Amravati, Maharashtra.</p>
+                
+                <div class="hero-buttons">
+                    <a href="appointment.html" class="btn">
+                        <i class="fa-solid fa-calendar-plus"></i> Book Appointment
+                    </a>
+                    <button class="emergency-btn" onclick="openEmergency()">
+                        <i class="fa-solid fa-truck-medical"></i> Emergency Contact
+                    </button>
+                </div>
+            </div>
+
+            <div class="hero-card-widget">
+                <div class="widget-item">
+                    <div class="widget-icon">
+                        <i class="fa-solid fa-child"></i>
+                    </div>
+                    <div class="widget-text">
+                        <h4>Dr. Ankush A. Korde</h4>
+                        <p>(General Physician)</p>
+                    </div>
+                </div>
+
+                <div class="widget-item">
+                    <div class="widget-icon">
+                        <i class="fa-solid fa-person-pregnant"></i>
+                    </div>
+                    <div class="widget-text">
+                        <h4>Dr. Shweta A. Korde</h4>
+                        <p>(General Physician & Gynaecologist)</p>
+                    </div>
+                </div>
+
+                <div class="widget-item">
+                    <div class="widget-icon">
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+                    </div>
+                    <div class="widget-text">
+                        <h4>OPD Timings (Mon-Wed, Fri-Sat)</h4>
+                        <p>Morning: 10 AM - 2 PM | Evening: 6 PM - 8 PM</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="section about-home">
+        <div class="section-heading">
+            <span>WELCOME TO OUR HOSPITAL</span>
+            <h2>About Our Healthcare Center</h2>
+            <p>Providing compassionate, comprehensive, and evidence-based healthcare for mothers, newborn babies, children, and women's health.</p>
+        </div>
+
+        <div class="about-grid">
+            <div class="about-content">
+                <h3>MOTHER & CHILD CARE UNIT OF EXCELLENCE</h3>
+                <p>KORDE MULTISPECIALITY MOTHER & CHILD CARE UNIT is a premier healthcare institution located in Warud, District Amravati, Maharashtra.</p>
+                <p>Equipped with specialized pediatric consultation, gynecological care, prenatal guidance, and inpatient support.</p>
+                <a href="about.html" class="btn">
+                    <i class="fa-solid fa-arrow-right"></i> Read Hospital Profile
+                </a>
+            </div>
+
+            <div class="about-highlight">
+                <div class="highlight-item">
+                    <strong><i class="fa-solid fa-building-hospital"></i> Hospital Name</strong>
+                    <span>KORDE MULTISPECIALITY MOTHER & CHILD CARE UNIT</span>
+                </div>
+                <div class="highlight-item">
+                    <strong><i class="fa-solid fa-layer-group"></i> Specialised Unit</strong>
+                    <span>MOTHER & CHILD CARE UNIT</span>
+                </div>
+                <div class="highlight-item">
+                    <strong><i class="fa-solid fa-location-dot"></i> Location & District</strong>
+                    <span>Warud, District Amravati, Maharashtra</span>
+                </div>
+                <div class="highlight-item">
+                    <strong><i class="fa-solid fa-certificate"></i> Official Registration</strong>
+                    <span>WMC/NCR-95/2023</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERACTIVE PATIENT ASSISTANT WIDGET (SYMPTOM CHECKER & VACCINATION CALCULATOR) -->
+    <section class="interactive-widget-section">
+        <div class="section-heading">
+            <span>PATIENT ASSISTANT</span>
+            <h2>Interactive Medical Tools</h2>
+            <p>Identify symptoms or calculate your child's immunization schedule instantly.</p>
+        </div>
+
+        <div class="widget-card-container">
+            <div class="tab-buttons">
+                <button class="tab-btn active" id="symptomTab" onclick="switchTab('symptom')">
+                    <i class="fa-solid fa-stethoscope"></i> Symptom & Doctor Recommender
+                </button>
+                <button class="tab-btn" id="vaccineTab" onclick="switchTab('vaccine')">
+                    <i class="fa-solid fa-syringe"></i> Pediatric Vaccination Calculator
+                </button>
+            </div>
+
+            <!-- TAB 1: SYMPTOM CHECKER -->
+            <div class="tab-content active" id="symptomContent">
+                <p style="color:var(--text-secondary); margin-bottom:18px; font-weight:600;">Click on your symptom to find the right specialist doctor:</p>
+                
+                <div class="symptom-grid">
+                    <div class="symptom-item" onclick="checkSymptom('fever')">
+                        <i class="fa-solid fa-temperature-high"></i>
+                        <p>Child Fever / Cough</p>
+                    </div>
+                    <div class="symptom-item" onclick="checkSymptom('vaccine')">
+                        <i class="fa-solid fa-syringe"></i>
+                        <p>Child Vaccination</p>
+                    </div>
+                    <div class="symptom-item" onclick="checkSymptom('pregnancy')">
+                        <i class="fa-solid fa-person-pregnant"></i>
+                        <p>Pregnancy / ANC</p>
+                    </div>
+                    <div class="symptom-item" onclick="checkSymptom('general')">
+                        <i class="fa-solid fa-user-doctor"></i>
+                        <p>General Health / Fever</p>
+                    </div>
+                    <div class="symptom-item" onclick="checkSymptom('neuro')">
+                        <i class="fa-solid fa-brain"></i>
+                        <p>Brain / Spine / Fits / Back Pain</p>
+                    </div>
+                </div>
+
+                <div class="symptom-result" id="symptomResult">
+                    <h4 style="color:var(--primary-dark); font-weight:800; margin-bottom:8px;"><i class="fa-solid fa-circle-info"></i> Medical Advice & Recommender</h4>
+                    <p id="symptomResultText" style="color:var(--text-secondary); margin-bottom:10px;"></p>
+                    <p id="recommendedDoctor" style="font-weight:800; color:var(--primary);"></p>
+                    <a href="appointment.html" class="btn" style="margin-top:12px;"><i class="fa-solid fa-calendar-check"></i> Book Consultation Now</a>
+                </div>
+            </div>
+
+            <!-- TAB 2: VACCINATION CALCULATOR -->
+            <div class="tab-content" id="vaccineContent">
+                <p style="color:var(--text-secondary); margin-bottom:18px; font-weight:600;">Enter your child's birth date to calculate immunization due dates:</p>
+                <div class="vax-form-row">
+                    <div class="form-group" style="margin-bottom:0; flex:1; min-width:220px;">
+                        <label for="babyDob"><i class="fa-solid fa-cake-candles"></i> Baby's Date of Birth *</label>
+                        <input type="date" id="babyDob">
+                    </div>
+                    <div class="form-group" style="margin-bottom:0;">
+                        <button type="button" class="btn" onclick="generateVaccineChart()">
+                            <i class="fa-solid fa-calculator"></i> Calculate Schedule
+                        </button>
+                    </div>
+                </div>
+
+                <div id="vaxChartOutput" style="display:none;"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- OUR DOCTORS SECTION -->
+    <section class="section doctors-home">
+        <div class="section-heading">
+            <span>MEDICAL EXPERTS</span>
+            <h2>Our Associated Doctors & Visiting Specialists</h2>
+            <p>Meet our highly qualified resident doctors and visiting super-specialists dedicated to your health.</p>
+        </div>
+
+        <div class="doctors">
+            <!-- DOCTOR 1 -->
+            <div class="doctor-card">
+                <div class="doctor-card-img-wrapper">
+                    <img src="images/dr-ankush-profile.png?v=4.0?v=4.0" alt="Dr. Ankush Ashokrao Korde">
+                </div>
+                <div class="doctor-card-content">
+                    <span class="doctor-badge"><i class="fa-solid fa-baby-carriage"></i> General Physician</span>
+                    <h3>Dr. Ankush Ashokrao Korde</h3>
+                    <p class="doctor-role">(General Physician)</p>
+                    <div class="doctor-card-details">
+                        <p><strong><i class="fa-solid fa-graduation-cap"></i> Qualification:</strong> B.A.M.S., M.D.</p>
+                        <p><strong><i class="fa-solid fa-id-card"></i> Registration No.:</strong> I-87509-A-1</p>
+                        <p><strong><i class="fa-solid fa-hospital-user"></i> Department:</strong> Mother & Child Unit</p>
+                        <p><strong><i class="fa-solid fa-phone"></i> Direct Contact:</strong> <a href="tel:9404064640" style="color:var(--primary); font-weight:700;">9404064640</a></p>
+                    </div>
+                    <div class="doctor-card-actions" style="display:flex; gap:8px; flex-wrap:wrap;">
+                        <a href="appointment.html" class="btn" style="flex:1;">
+                            <i class="fa-solid fa-calendar-check"></i> Book OPD
+                        </a>
+                        <a href="https://wa.me/919404064640" target="_blank" class="btn btn-whatsapp" title="WhatsApp" style="background:#25d366 !important; border-color:#25d366 !important; color:#ffffff !important;">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                        <a href="https://www.instagram.com/dr.ankush_korde/" target="_blank" class="btn btn-instagram" title="Instagram" style="background:linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%) !important; border:none !important; color:#ffffff !important;">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="https://www.facebook.com/share/14ws848YgEJ/" target="_blank" class="btn btn-facebook" title="Facebook" style="background:#1877f2 !important; border-color:#1877f2 !important; color:#ffffff !important;">
+                            <i class="fa-brands fa-facebook"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DOCTOR 2 -->
+            <div class="doctor-card">
+                <div class="doctor-card-img-wrapper">
+                    <img src="images/dr-shweta-profile.png?v=4.0?v=4.0" alt="Dr. Shweta Ankush Korde">
+                </div>
+                <div class="doctor-card-content">
+                    <span class="doctor-badge"><i class="fa-solid fa-person-pregnant"></i> General Physician & Gynaecologist</span>
+                    <h3>Dr. Shweta Ankush Korde</h3>
+                    <p class="doctor-role">(General Physician & Gynaecologist)</p>
+                    <div class="doctor-card-details">
+                        <p><strong><i class="fa-solid fa-graduation-cap"></i> Qualification:</strong> B.A.M.S.</p>
+                        <p><strong><i class="fa-solid fa-id-card"></i> Registration No.:</strong> I-93744-A</p>
+                        <p><strong><i class="fa-solid fa-hospital-user"></i> Department:</strong> Mother & Child Unit</p>
+                        <p><strong><i class="fa-solid fa-phone"></i> Direct Contact:</strong> <a href="tel:9404064640" style="color:var(--primary); font-weight:700;">9404064640</a></p>
+                    </div>
+                    <div class="doctor-card-actions" style="display:flex; gap:8px; flex-wrap:wrap;">
+                        <a href="appointment.html" class="btn" style="flex:1;">
+                            <i class="fa-solid fa-calendar-check"></i> Book OPD
+                        </a>
+                        <a href="https://wa.me/919404064640" target="_blank" class="btn btn-whatsapp" title="WhatsApp" style="background:#25d366 !important; border-color:#25d366 !important; color:#ffffff !important;">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                        <a href="https://www.instagram.com/dr.shweta_raut_korde/" target="_blank" class="btn btn-instagram" title="Instagram" style="background:linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%) !important; border:none !important; color:#ffffff !important;">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="https://www.facebook.com/share/1EpqUMMubM/" target="_blank" class="btn btn-facebook" title="Facebook" style="background:#1877f2 !important; border-color:#1877f2 !important; color:#ffffff !important;">
+                            <i class="fa-brands fa-facebook"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DOCTOR 3 -->
+            <div class="doctor-card">
+                <div class="doctor-card-img-wrapper">
+                    <img src="images/dr-paresh-profile.png?v=4.0?v=4.0?v=3.0" alt="Dr. Paresh A. Korde Neurosurgeon">
+                </div>
+                <div class="doctor-card-content">
+                    <span class="doctor-badge" style="background:#0d9488;"><i class="fa-solid fa-brain"></i> Neurosurgeon</span>
+                    <h3>Dr. Paresh A. Korde</h3>
+                    <p class="doctor-role">(Neurosurgeon & Brain/Spine Specialist)</p>
+                    <div class="doctor-card-details">
+                        <p><strong><i class="fa-solid fa-graduation-cap"></i> Qualification:</strong> MS, MCh Neurosurgery (KERALA)</p>
+                        <p><strong><i class="fa-solid fa-award"></i> Fellowships:</strong> Fellow Japan & France (Endovascular)</p>
+                        <p><strong><i class="fa-solid fa-calendar-day"></i> Schedule:</strong> 3rd Sunday Every Month (12 - 3 PM)</p>
+                        <p><strong><i class="fa-solid fa-phone"></i> Direct Contact:</strong> <a href="tel:9403106464" style="color:var(--primary); font-weight:700;">9403106464</a></p>
+                    </div>
+                    <div class="doctor-card-actions" style="display:flex; gap:8px; flex-wrap:wrap;">
+                        <a href="appointment.html" class="btn" style="flex:1;">
+                            <i class="fa-solid fa-calendar-check"></i> Book OPD
+                        </a>
+                        <a href="https://wa.me/919403106464" target="_blank" class="btn btn-whatsapp" title="WhatsApp" style="background:#25d366 !important; border-color:#25d366 !important; color:#ffffff !important;">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUVARNAPRASHAN SANSKAR SECTION -->
+    <section class="section" style="background:linear-gradient(135deg, #fffcf0 0%, #fef9c3 100%); border-top:1px solid #fde047; border-bottom:1px solid #fde047;">
+        <div class="section-heading">
+            <span style="color:#b45309;"><i class="fa-solid fa-sun"></i> AYURVEDIC IMMUNITY & BRAIN BOOSTER</span>
+            <h2 style="color:#78350f;">Suvarnaprashan Sanskar</h2>
+            <p style="color:#92400e;">Natural immunity, memory, and physical growth drops for children from birth up to 16 years of age.</p>
+        </div>
+
+        <div class="suvarnaprashan-card">
+            <h3><i class="fa-solid fa-droplet" style="color:#d97706;"></i> Suvarnaprashan Drops: For All Children (Birth to 16 Years)</h3>
+            <p style="margin-top:10px; color:#78350f; font-size:16px;">
+                Suvarnaprashan is administered on every monthly <strong>Pushya Nakshatra</strong> day and on a <strong>daily routine</strong> basis. It enhances children's immunity, memory retention, and overall physical development.
+            </p>
+
+            <div class="suvarnaprashan-grid">
+                <div class="suvarnaprashan-feature">
+                    <h4 style="color:#92400e; font-weight:700;"><i class="fa-solid fa-shield-halved" style="color:#d97706;"></i> Immunity Booster</h4>
+                    <p style="font-size:14px; color:#78350f; margin-top:6px;">Protects children against frequent seasonal fevers, coughs, colds, and recurrent infections.</p>
+                </div>
+                <div class="suvarnaprashan-feature">
+                    <h4 style="color:#92400e; font-weight:700;"><i class="fa-solid fa-brain" style="color:#d97706;"></i> Memory & Intelligence (IQ)</h4>
+                    <p style="font-size:14px; color:#78350f; margin-top:6px;">Sharpens memory retention, mental concentration, learning capacity, and cognitive intelligence.</p>
+                </div>
+                <div class="suvarnaprashan-feature">
+                    <h4 style="color:#92400e; font-weight:700;"><i class="fa-solid fa-child-reaching" style="color:#d97706;"></i> Holistic Physical Growth</h4>
+                    <p style="font-size:14px; color:#78350f; margin-top:6px;">Improves digestion, supports healthy height & weight gain, and promotes glowing skin health.</p>
+                </div>
+            </div>
+
+            <div style="margin-top:24px; text-align:center;">
+                <a href="tel:9404064640" class="btn" style="background:#d97706; border-color:#d97706;">
+                    <i class="fa-solid fa-phone"></i> Inquire Suvarnaprashan Schedule: 9404064640
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="section services-home">
+        <div class="section-heading">
+            <span>CARE & TREATMENTS</span>
+            <h2>Our Key Services & Advanced Facilities</h2>
+            <p>Comprehensive pediatric care, core general physician services, and modern hospital facilities.</p>
+        </div>
+
+        <div class="services services-3col">
+            <div class="service">
+                <div class="service-icon-box">
+                    <i class="fa-solid fa-baby"></i>
+                </div>
+                <h3>Pediatric & Neonatal Care</h3>
+                <p>Newborn care, well-child checkups, growth & development assessments, and childhood illness treatments by Dr. Ankush Korde.</p>
+            </div>
+
+            <div class="service">
+                <div class="service-icon-box">
+                    <i class="fa-solid fa-user-doctor"></i>
+                </div>
+                <h3>General Physician Services</h3>
+                <p>Routine physical exams, acute illness care, chronic disease management (BP & Diabetes), and minor injury care by Dr. Shweta Korde.</p>
+            </div>
+
+            <div class="service">
+                <div class="service-icon-box">
+                    <i class="fa-solid fa-lightbulb"></i>
+                </div>
+                <h3>LED Phototherapy & Facilities</h3>
+                <p>LED Phototherapy for neonatal jaundice, painless machine ear/nose piercing, nebulization, cardiac monitor, and Suvarnaprashan drops.</p>
+            </div>
+        </div>
+
+        <div class="section-button-center">
+            <a href="services.html" class="btn">
+                <i class="fa-solid fa-list-check"></i> View All Services & Facilities List
+            </a>
+        </div>
+    </section>
+
+    <!-- IN-HOUSE KORDE MEDICAL PHARMACY CARD -->
+    <section class="section" style="background:var(--surface);">
+        <div class="section-heading">
+            <span>24/7 MEDICINE & PHARMACY</span>
+            <h2>In-House Korde Medical & Pharmacy Counter</h2>
+            <p>Convenient on-site access to genuine pediatric formulations, maternal care drugs, and emergency medical supplies.</p>
+        </div>
+
+        <div class="pharmacy-card">
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px;">
+                <div>
+                    <span style="background:rgba(16,185,129,0.2); color:#6ee7b7; padding:4px 14px; border-radius:var(--radius-full); font-size:13px; font-weight:700; border:1px solid rgba(16,185,129,0.4);">
+                        <i class="fa-solid fa-pills"></i> ON-SITE PHARMACY
+                    </span>
+                    <h3 style="margin-top:10px;">Korde Medical & Pharmacy</h3>
+                    <p style="color:#e2e8f0; font-size:15px; margin-top:4px;">In-house medical store providing genuine pediatric medicines, maternal care essentials, vaccines, and general prescription drugs.</p>
+                </div>
+                <div style="display:flex; gap:10px; flex-wrap:wrap;">
+                    <a href="tel:9325531047" class="btn" style="background:#10b981; border-color:#10b981;">
+                        <i class="fa-solid fa-phone"></i> Call Pharmacy Desk: 9325531047
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+            <!-- HEALTH BLOG & MEDICAL KNOWLEDGE SECTION (GYANKOSH) -->
+    <section class="section health-blog-home" style="background:var(--bg-main); padding-top:40px;">
+        <div class="section-heading">
+            <span>HEALTH KNOWLEDGE & ARTICLES</span>
+            <h2>Korde Hospital Health Blog & Gyankosh</h2>
+            <p>Evidence-Based Ayurvedic & Pediatric Wellness Guidance by Korde Multispeciality Hospital</p>
+        </div>
+
+        <div class="blog-grid" style="display:flex; justify-content:center;">
+            <!-- FULL OPEN MASTER ARTICLE: SUVARNAPRASHAN -->
+            <div class="blog-card" style="max-width: 900px; width: 100%; margin: 0 auto 20px auto;">
+                <div class="blog-header-banner" style="background:linear-gradient(135deg, #075b75 0%, #0d9488 100%); padding: 25px 30px;">
+                    <span class="blog-badge" style="background:rgba(255,255,255,0.22); color:#ffffff;"><i class="fa-solid fa-sun"></i> AYURVEDA & PEDIATRIC IMMUNITY</span>
+                    <h2 style="font-size:24px; font-weight:800; color:#ffffff; margin:12px 0 6px;">Benefits of Suvarnaprashan (Swarnaprashana): Origins, Core Ingredients & Modern Insights</h2>
+                    <h4 style="font-size:13px; opacity:0.9; margin:0; color:#ccfbf1;"><i class="fa-solid fa-calendar-check"></i> Classical Ayurvedic Pediatrics & Wellness Guide | Monthly Pushya Nakshatra</h4>
+                </div>
+                <div class="blog-card-content" style="padding: 30px;">
+                    <div class="blog-author" style="margin-bottom:20px; font-size:15px; color:#075b75; font-weight:700;">
+                        <i class="fa-solid fa-user-doctor"></i> Dr. Ankush Ashokrao Korde | Consulting Physician & Child Healthcare Specialist
+                    </div>
+                    
+                    <p class="blog-excerpt" style="font-size:15px; line-height:1.8; color:#334155; margin-bottom:25px;">
+                        <strong>Suvarnaprashan</strong> (also known as <em>Swarnaprashana</em> or <em>Suvarna Prashana</em>) is an ancient Ayurvedic immunization and rejuvenation ritual for children. The term translates literally to "gold consumption" (<em>Suvarna</em> meaning gold and <em>Prashana</em> meaning to eat or lick). It is classified as one of the 16 <em>Samskaras</em> (sacred life-stage rituals) in classical Indian texts.
+                    </p>
+
+                    <div style="background:#f8fafc; border-left:4px solid #075b75; padding:18px 20px; border-radius:10px; margin-bottom:24px;">
+                        <h3 style="color:#075b75; margin:0 0 10px; font-size:17px; font-weight:700;"><i class="fa-solid fa-scroll"></i> 1. Historical and Canonical Origins</h3>
+                        <ul style="color:#334155; line-height:1.7; font-size:14px; margin:0; padding-left:20px;">
+                            <li><strong>Primary Source Text:</strong> The foundational description of Suvarnaprashan comes from the <em>Kashyapa Samhita</em>, an ancient Ayurvedic treatise dedicated primarily to pediatrics (<em>Kaumarbhritya</em>).</li>
+                            <li><strong>The Ritual Practice:</strong> Historically, it is rooted in <em>Jatakarma Samskara</em>—a newborn care ritual performed immediately after birth. Classical literature like the <em>Manusmriti</em> and texts by ancient sages like Acharya Vagbhatta and Acharya Sushrut dictate making the infant lick a mixture of pure gold, honey, ghee, and specific herbs while chanting protective hymns to purify and strengthen the baby.</li>
+                        </ul>
+                    </div>
+
+                    <div style="background:#f8fafc; border-left:4px solid #0d9488; padding:18px 20px; border-radius:10px; margin-bottom:24px;">
+                        <h3 style="color:#0d9488; margin:0 0 10px; font-size:17px; font-weight:700;"><i class="fa-solid fa-mortar-pestle"></i> 2. Core Ingredients of the Formulation</h3>
+                        <p style="color:#475569; font-size:14px; margin-bottom:12px;">The electuary is prepared by blending four primary classical components:</p>
+                        <ul style="color:#334155; line-height:1.7; font-size:14px; margin:0; padding-left:20px;">
+                            <li><strong>Swarna Bhasma (Purified Gold Ash):</strong> Gold is processed through rigorous, classical Ayurvedic purification methods to convert it into nano-sized ash particle forms, making it bioavailable and safe for consumption.</li>
+                            <li><strong>Cow Ghrita (Pure Ghee):</strong> Acting as a lipid carrier, pure cow ghee easily crosses the blood-brain barrier to nourish the nervous system.</li>
+                            <li><strong>Madhu (Raw Honey):</strong> Serves as a natural catalyst (<em>Anupana</em>) to improve taste and cellular absorption while providing inherent antimicrobial properties.</li>
+                            <li><strong>Medhya Herbs (Nootropic Herbs):</strong> Depending on specific scriptural formulations (such as those by Acharya Sushrut), the blend includes powerful brain-tonics like <em>Brahmi, Vacha, Shankhapushpi, Kustha,</em> and <em>Durva</em> to enhance cognitive development.</li>
+                        </ul>
+                    </div>
+
+                    <div style="background:#f8fafc; border-left:4px solid #d97706; padding:18px 20px; border-radius:10px; margin-bottom:24px;">
+                        <h3 style="color:#b45309; margin:0 0 10px; font-size:17px; font-weight:700;"><i class="fa-solid fa-star"></i> 3. Key Benefits Listed in Classical Texts</h3>
+                        <p style="color:#475569; font-size:14px; margin-bottom:12px;">According to classical Ayurvedic claims and modern clinical reviews, Suvarnaprashan acts as a <em>Rasayana</em> (rejuvenative agent) offering several holistic health benefits:</p>
+                        <ul style="color:#334155; line-height:1.7; font-size:14px; margin:0; padding-left:20px;">
+                            <li><strong>Immune Modulation:</strong> Acts as a non-specific immune booster, increasing a child's natural resistance against recurrent seasonal infections, coughs, and colds.</li>
+                            <li><strong>Cognitive Enhancement:</strong> Improves memory capacity (<em>Medha</em>), intellect, concentration, and overall grasp of speech and language.</li>
+                            <li><strong>Physical Development:</strong> Supports metabolic function, enhances physical strength, and improves skin complexion.</li>
+                        </ul>
+                    </div>
+
+                    <div style="background:#f8fafc; border-left:4px solid #805ad5; padding:18px 20px; border-radius:10px; margin-bottom:24px;">
+                        <h3 style="color:#6b46c1; margin:0 0 10px; font-size:17px; font-weight:700;"><i class="fa-solid fa-calendar-check"></i> 4. Administration, Dosage, and Timing</h3>
+                        <ul style="color:#334155; line-height:1.7; font-size:14px; margin:0; padding-left:20px;">
+                            <li><strong>Age Group:</strong> Classically indicated for children from the time of birth up to 16 years of age.</li>
+                            <li><strong>The Significance of Pushya Nakshatra:</strong> While it can be given daily for specific therapeutic goals, it is traditionally administered once a month on the day of <strong>Pushya Nakshatra</strong>. According to Hindu astrology and Ayurveda, this lunar mansion is considered highly auspicious, and medicines given on this day yield the highest efficacy and potency.</li>
+                            <li><strong>Dosage:</strong> The dosage varies by age and the concentration of the Swarna Bhasma used, typically calculated by an Ayurvedic physician.</li>
+                        </ul>
+                    </div>
+
+                    <div style="background:#eff6ff; border-left:4px solid #2563eb; padding:18px 20px; border-radius:10px; margin-bottom:24px;">
+                        <h3 style="color:#1d4ed8; margin:0 0 10px; font-size:17px; font-weight:700;"><i class="fa-solid fa-user-doctor"></i> 5. The Modern Medical Perspective</h3>
+                        <p style="color:#1e3a8a; line-height:1.7; font-size:14px; margin:0;">
+                            <strong>Adjuvant, Not a Replacement:</strong> Leading practitioners emphasize that Suvarnaprashan is a traditional wellness protocol meant to complement—not replace—routine modern pediatric healthcare, standard clinical care, and compulsory childhood vaccination schedules.
+                        </p>
+                    </div>
+
+                    <div class="blog-footer" style="margin-top:30px; border-top:1px solid #e2e8f0; padding-top:20px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">
+                        <span style="font-size:13.5px; color:var(--text-secondary); font-weight:600;"><i class="fa-solid fa-clock"></i> 6 Min Read</span>
+                        <a href="appointment.html" class="btn" style="background:#075b75; color:#ffffff;">
+                            <i class="fa-solid fa-calendar-plus"></i> Book Suvarnaprashan Drops OPD
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-button-center" style="margin-top:25px;">
+            <a href="blog.html" class="btn">
+                <i class="fa-solid fa-newspaper"></i> View Health Blog Page
+            </a>
+        </div>
+    </section>
+
+    <!-- LOCATION & TIMINGS -->
+    <section class="section location-home">
+        <div class="section-heading">
+            <span>VISIT OUR CENTER</span>
+            <h2>Hospital Location & Timings</h2>
+            <p>Easy access, central location in Warud with convenient OPD hours.</p>
+        </div>
+
+        <div class="location-grid">
+            <div class="location-card">
+                <h3><i class="fa-solid fa-map-location-dot"></i> Location Address</h3>
+                <p class="hospital-name">KORDE MULTISPECIALITY MOTHER & CHILD CARE UNIT</p>
+                <p><i class="fa-solid fa-location-dot"></i> Indira Chowk, Ring Road, Warud, Taluka: Warud, Dist: Amravati - 444906</p>
+                <p><i class="fa-solid fa-certificate"></i> Reg. No: WMC/NCR-95/2023</p>
+                <p><i class="fa-solid fa-phone"></i> OPD Registration Desk: 9403106464</p>
+                <br>
+                <a href="https://www.google.com/maps/search/?api=1&query=KORDE+MULTISPECIALITY+HOSPITAL+Warud+Amravati+Maharashtra" target="_blank" class="btn">
+                    <i class="fa-solid fa-route"></i> Get Map Directions
+                </a>
+            </div>
+
+            <div class="timing-card">
+                <h3><i class="fa-solid fa-clock"></i> Weekly Schedule & OPD Hours</h3>
+                <div class="timing-row">
+                    <span>OPD Registration Desk</span>
+                    <strong>10:00 AM - 11:00 AM | 04:00 PM - 05:00 PM</strong>
+                </div>
+                <div class="timing-row">
+                    <span>Morning OPD Session</span>
+                    <strong>10:00 AM - 02:00 PM</strong>
+                </div>
+                <div class="timing-row">
+                    <span>Evening OPD Session</span>
+                    <strong>06:00 PM - 08:00 PM</strong>
+                </div>
+                <div class="timing-row">
+                    <span>Sunday Session</span>
+                    <strong>10:00 AM - 02:00 PM</strong>
+                </div>
+                <div class="timing-row closed">
+                    <span>Thursday</span>
+                    <strong>Closed (Weekly Off)</strong>
+                </div>
+                <br>
+                <a href="contact.html" class="btn btn-secondary" style="width:100%;">
+                    <i class="fa-solid fa-calendar-days"></i> Detailed Schedule & Contact
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ ACCORDION SECTION -->
+    <section class="section" style="background:var(--surface);">
+        <div class="section-heading">
+            <span>HELP & INFORMATION</span>
+            <h2>Frequently Asked Questions</h2>
+            <p>Quick answers to common questions regarding OPD consultations and hospital visits.</p>
+        </div>
+
+        <div class="faq-grid">
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    <span>What are the OPD consultation hours at Korde Hospital?</span>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    OPD consultation hours are Morning: 10:00 AM to 2:00 PM and Evening: 6:00 PM to 8:00 PM from Monday to Wednesday, Friday, and Saturday. On Sunday, morning OPD is open from 10:00 AM to 2:00 PM. Thursday is closed.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    <span>How can I book an appointment with Dr. Ankush Korde or Dr. Shweta Korde?</span>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    You can book an appointment online through the <a href="appointment.html">Book Appointment</a> page on this website, or call the hospital reception directly at 9404064640.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    <span>Is emergency child and maternal care available?</span>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    Yes, for emergency contact, you can call Dr. Ankush Korde at 9404064640 or Dr. Shweta Korde at 9404064640 directly or click the Emergency Call button on the website.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    <span>Where is the hospital located in Warud?</span>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    The hospital is located at Indira Chowk, Ring Road, Warud, District Amravati, Maharashtra. You can view the exact location map on our <a href="contact.html">Contact Us & Location</a> page.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-column">
+                <h3><i class="fa-solid fa-hospital-user"></i> KORDE MULTISPECIALITY</h3>
+                <p>MOTHER &amp; CHILD CARE UNIT</p>
+                <p>Indira Chowk, Ring Road, Warud, Maharashtra</p>
+                <p><strong style="color:white;">Reg No:</strong> WMC/NCR-95/2023</p>
+                <div style="border-radius:10px; overflow:hidden; border:2px solid rgba(255,255,255,0.25); margin-top:12px; box-shadow:0 6px 18px rgba(0,0,0,0.35); width:100%; height:135px; max-width:280px; background:#e5e7eb;">
+                    <iframe src="https://maps.google.com/maps?q=KORDE+MULTISPECIALITY+HOSPITAL+Warud+Amravati+Maharashtra&t=&z=15&ie=UTF8&iwloc=&output=embed" width="100%" height="135" style="border:0; display:block;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+                <a href="https://www.google.com/maps/search/?api=1&query=KORDE+MULTISPECIALITY+HOSPITAL+Warud+Amravati+Maharashtra" target="_blank" style="color:#2dd4bf; font-weight:700; font-size:12px; display:inline-flex; align-items:center; gap:6px; margin-top:8px; text-decoration:none;">
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Open in Google Maps
+                </a>
+            </div>
+
+            <div class="footer-column">
+                <h3><i class="fa-solid fa-link"></i> Quick Navigation</h3>
+                <a href="index.html"><i class="fa-solid fa-angle-right"></i> Home</a>
+                <a href="about.html"><i class="fa-solid fa-angle-right"></i> About Us</a>
+                <a href="doctors.html"><i class="fa-solid fa-angle-right"></i> Our Doctors</a>
+                <a href="services.html"><i class="fa-solid fa-angle-right"></i> Services &amp; OPD</a>
+                <a href="appointment.html"><i class="fa-solid fa-angle-right"></i> Book Appointment</a>
+                <a href="contact.html"><i class="fa-solid fa-angle-right"></i> Contact Us</a>
+            </div>
+
+            <div class="footer-column">
+                <h3><i class="fa-solid fa-phone"></i> Direct Contacts</h3>
+                <a href="tel:9403106464"><i class="fa-solid fa-phone-volume"></i> OPD Desk: 9403106464</a>
+                <a href="tel:9404064640"><i class="fa-solid fa-phone"></i> Dr. Ankush Korde: 9404064640</a>
+                <a href="tel:9404064640"><i class="fa-solid fa-phone"></i> Dr. Shweta Korde: 9404064640</a>
+                <a href="tel:9404064640"><i class="fa-solid fa-hospital"></i> Hospital: 9404064640</a>
+                <a href="contact.html"><i class="fa-solid fa-clock"></i> View OPD Hours</a>
+            </div>
+
+            <div class="footer-column">
+                <h3><i class="fa-solid fa-share-nodes"></i> Official Channels</h3>
+                <p>Connect with us on official channels:</p>
+                <div style="display:flex; gap:8px; margin:10px 0 16px; flex-wrap:wrap;">
+                    <a href="https://wa.me/919403106464" target="_blank" class="btn btn-whatsapp" style="padding:6px 12px; font-size:13px;"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+                    <a href="https://www.instagram.com" target="_blank" class="btn btn-instagram" style="padding:6px 12px; font-size:13px;"><i class="fa-brands fa-instagram"></i> Instagram</a>
+                    <a href="https://www.facebook.com/share/14ws848YgEJ/" target="_blank" class="btn btn-facebook" style="padding:6px 12px; font-size:13px;"><i class="fa-brands fa-facebook"></i> Facebook</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© KORDE MULTISPECIALITY MOTHER & CHILD CARE UNIT | All Rights Reserved.</p>
+            <p>Warud, District Amravati, Maharashtra</p>
+        </div>
+    </footer>
+
+    <!-- FLOATING ACTION BUTTONS (WHATSAPP, INSTAGRAM, FACEBOOK & EMERGENCY) -->
+    <div class="floating-widget-container" style="position:fixed; bottom:25px; right:25px; z-index:99999; display:flex; flex-direction:column; gap:12px; align-items:flex-end;">
+        <button class="floating-emergency" onclick="openEmergency()" aria-label="Emergency Hotline" style="display:inline-flex; align-items:center; justify-content:center; gap:10px; background:#dc2626; color:#ffffff !important; padding:14px 22px; border-radius:9999px; border:none; outline:none; font-weight:700; font-size:15px; box-shadow:0 8px 24px rgba(220,38,38,0.5); cursor:pointer;">
+            <i class="fa-solid fa-phone-volume" style="font-size:20px; color:#ffffff;"></i> Emergency
+        </button>
+    </div>
+
+    <!-- EMERGENCY POPUP MODAL -->
+    <div id="emergencyPopup" class="emergency-popup">
+        <div class="emergency-box">
+            <h2><i class="fa-solid fa-triangle-exclamation"></i> Emergency Hotlines</h2>
+            <div class="emergency-contact">
+                <div>
+                    <h3>Dr. Ankush Ashokrao Korde</h3>
+                    <p>General Physician | 9404064640</p>
+                </div>
+                <a href="tel:9404064640" class="call-btn"><i class="fa-solid fa-phone"></i> Call</a>
+            </div>
+            <div class="emergency-contact">
+                <div>
+                    <h3>Dr. Shweta Ankush Korde</h3>
+                    <p>Gynaecologist & Physician | 9404064640</p>
+                </div>
+                <a href="tel:9404064640" class="call-btn"><i class="fa-solid fa-phone"></i> Call</a>
+            </div>
+            <div class="emergency-contact">
+                <div>
+                    <h3>Hospital Main Reception</h3>
+                    <p>Warud Center | 9404064640</p>
+                </div>
+                <a href="tel:9404064640" class="call-btn"><i class="fa-solid fa-phone"></i> Call</a>
+            </div>
+            <button class="close-btn" onclick="closeEmergency()"><i class="fa-solid fa-xmark"></i> Close Emergency Modal</button>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/chatbot.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+<script type="text/javascript">
+function googleTranslateElementInit() {
+  new google.translate.TranslateElement({
+    pageLanguage: 'en',
+    includedLanguages: 'en,hi,mr',
+    autoDisplay: false
+  }, 'google_translate_element');
+}
+</script>
+<script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

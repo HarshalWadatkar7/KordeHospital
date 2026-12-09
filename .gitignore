@@ -1,0 +1,11 @@
+# Compiled binaries and IDE folders
+build/
+.settings/
+*.class
+*.war
+*.zip
+*.log
+
+# Temporary root screenshots / crop files
+crop_*.png
+sign_*.png
