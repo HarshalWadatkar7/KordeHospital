@@ -26,6 +26,7 @@ import jakarta.servlet.http.HttpSession;
         "/AdminAppointmentsServlet",
         "/AdminContentServlet",
         "/AppointmentListServlet",
+        "/AppointmentDeleteServlet",
         "/UpdateAppointmentStatusServlet",
         "/MedicalVisitEntryServlet",
         "/MedicalVisitListServlet",

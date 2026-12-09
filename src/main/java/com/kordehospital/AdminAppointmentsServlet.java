@@ -31,6 +31,7 @@ public class AdminAppointmentsServlet extends HttpServlet {
         String date = request.getParameter("date");
         String status = request.getParameter("status");
         String updated = request.getParameter("updated");
+        String deleted = request.getParameter("deleted");
 
         response.setContentType("text/html;charset=UTF-8");
 
@@ -145,6 +146,15 @@ public class AdminAppointmentsServlet extends HttpServlet {
                 );
             }
 
+            if ("success".equals(deleted)) {
+
+                out.println(
+                        "<div class='success' style='background:#fee2e2; color:#991b1b; border:1px solid #fca5a5;'>"
+                        + "Appointment booking deleted permanently!"
+                        + "</div>"
+                );
+            }
+
             out.println("<div class='filter'>");
 
             out.println("<h3>Search Appointments</h3>");
@@ -227,6 +237,7 @@ public class AdminAppointmentsServlet extends HttpServlet {
             out.println("<th>Status</th>");
             out.println("<th>Update</th>");
             out.println("<th>Reminder Notification</th>");
+            out.println("<th>Delete</th>");
 
             out.println("</tr>");
 
@@ -360,6 +371,13 @@ public class AdminAppointmentsServlet extends HttpServlet {
                 out.println("<a href='" + smsLink + "' style='background:#0284c7; color:white; padding:6px 8px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none; display:inline-flex; align-items:center; gap:4px;' title='Send SMS to Patient'><i class='fa-solid fa-comment-sms'></i> SMS</a>");
                 out.println("</td>");
 
+                out.println("<td>");
+                out.println("<form method='post' action='AppointmentDeleteServlet' style='margin:0;' onsubmit=\"return confirm('Are you sure you want to permanently delete Booking #" + aId + "?');\">");
+                out.println("<input type='hidden' name='id' value='" + aId + "'>");
+                out.println("<button type='submit' style='background:#dc2626; color:white; border:none; padding:7px 11px; border-radius:6px; font-size:12px; font-weight:700; cursor:pointer; display:inline-flex; align-items:center; gap:4px;' title='Delete Appointment'><i class='fa-solid fa-trash'></i> Delete</button>");
+                out.println("</form>");
+                out.println("</td>");
+
                 out.println("</tr>");
             }
 
@@ -368,7 +386,7 @@ public class AdminAppointmentsServlet extends HttpServlet {
                 out.println("<tr>");
 
                 out.println(
-                        "<td colspan='10' style='text-align:center;'>"
+                        "<td colspan='11' style='text-align:center;'>"
                         + "No appointments found."
                         + "</td>"
                 );
