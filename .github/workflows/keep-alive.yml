@@ -1,0 +1,15 @@
+name: Keep Korde Hospital Alive
+
+on:
+  schedule:
+    # Ping every 5 minutes to prevent Render free instance 15-min idle spin-down
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+
+jobs:
+  ping-health:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping Render Health Endpoint
+        run: |
+          curl -fsSL --max-time 65 "https://korde-hospital.onrender.com/health" || exit 0
